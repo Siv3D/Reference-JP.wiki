@@ -1,5 +1,5 @@
 ### Siv3D について
-[Home](https://github.com/Siv3D/Reference-JP/wiki)
+* [Home](https://github.com/Siv3D/Reference-JP/wiki)
 
 ### チュートリアル
 

@@ -9,6 +9,13 @@
 1. 
 1. 
 
+<details>
+<summary>おりたたみテスト</summary>
+a  
+b  
+c  
+</details>
+
 ### 学習コース
 
 

@@ -6,6 +6,10 @@
 * よくある質問
 * ギャラリー
 
+### サポート
+* ユーザ助け合い所
+* Slack
+* 開発者への連絡先
 
 ### [入門チュートリアル](https://github.com/Siv3D/Reference-JP/wiki/入門チュートリアル)
 1. [Siv3D の基本](https://github.com/Siv3D/Reference-JP/wiki/Siv3D%E3%81%AE%E5%9F%BA%E6%9C%AC)

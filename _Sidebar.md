@@ -48,6 +48,7 @@ c
 
 ### サンプル
 * [ブロックくずし](https://github.com/Siv3D/Reference-JP/wiki/ブロックくずし)
+* [時計](https://github.com/Siv3D/Reference-JP/wiki/時計)
 
 ### 開発のヒント
 * [色の表現](https://github.com/Siv3D/Reference-JP/wiki/%E8%89%B2%E3%81%AE%E8%A1%A8%E7%8F%BE)

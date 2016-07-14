@@ -2,7 +2,7 @@
 * [Home](https://github.com/Siv3D/Reference-JP/wiki)
 
 ### チュートリアル
-
+* [入門チュートリアル](https://github.com/Siv3D/Reference-JP/wiki/入門チュートリアル)
 
 ### 学習コース
 

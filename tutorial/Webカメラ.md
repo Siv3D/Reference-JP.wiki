@@ -1,5 +1,3 @@
-# 22. Web カメラ
-
 ## 利用可能な Web カメラの一覧を取得する
 ![利用可能な Web カメラの一覧を取得する](https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Webcam/enumerate.png "利用可能な Web カメラの一覧を取得する")  
 ```cpp

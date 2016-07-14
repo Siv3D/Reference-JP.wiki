@@ -42,13 +42,6 @@
 1. [アプリケーションの公開](https://github.com/Siv3D/Reference-JP/wiki/%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%85%AC%E9%96%8B)
 1. [さらに学ぶには](https://github.com/Siv3D/Reference-JP/wiki/%E3%81%95%E3%82%89%E3%81%AB%E5%AD%A6%E3%81%B6%E3%81%AB%E3%81%AF)
 
-<details>
-<summary>おりたたみテスト</summary>
-a  
-b  
-c  
-</details>
-
 ### 学習コース
 
 

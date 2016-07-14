@@ -1,5 +1,3 @@
-# 19. GUI
-
 ## 基本ウィジェット
 ![基本ウィジェット](https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/GUI/widgets.png "基本ウィジェット")  
 ```cpp

@@ -53,6 +53,7 @@
 ### サンプル
 * [スケッチブック](https://github.com/Siv3D/Reference-JP/wiki/スケッチブック)
 * [画像ビューアー](https://github.com/Siv3D/Reference-JP/wiki/画像ビューアー)
+* [オーディオスペクトラム](https://github.com/Siv3D/Reference-JP/wiki/オーディオスペクトラム)
 * [ブロックくずし](https://github.com/Siv3D/Reference-JP/wiki/ブロックくずし)
 * [時計](https://github.com/Siv3D/Reference-JP/wiki/時計)
 * [シューティングゲーム](https://github.com/Siv3D/Reference-JP/wiki/シューティングゲーム)

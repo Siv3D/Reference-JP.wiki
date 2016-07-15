@@ -1,4 +1,4 @@
-![]()  
+![aobench](https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/AOBench/AOBench.png)  
 ベンチマークプログラム [aobench](http://code.google.com/p/aobench/) のSiv3D/C++実装
 ```cpp
 # include <Siv3D.hpp>

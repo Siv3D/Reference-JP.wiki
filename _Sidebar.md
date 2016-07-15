@@ -61,6 +61,7 @@
 * [15パズル](https://github.com/Siv3D/Reference-JP/wiki/15パズル)
 * [ブロックくずし](https://github.com/Siv3D/Reference-JP/wiki/ブロックくずし)
 * [時計](https://github.com/Siv3D/Reference-JP/wiki/時計)
+* [音楽プレイヤー](https://github.com/Siv3D/Reference-JP/wiki/音楽プレイヤー)
 * [シューティングゲーム](https://github.com/Siv3D/Reference-JP/wiki/シューティングゲーム)
 
 ### 開発のヒント

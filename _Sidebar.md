@@ -51,7 +51,7 @@
 ### 逆引きリファレンス
 
 ### サンプル
-* [スケッチブック](https://github.com/Siv3D/Reference-JP/wiki/スケッチブック)
+* [スケッチ](https://github.com/Siv3D/Reference-JP/wiki/スケッチ)
 * [画像ビューアー](https://github.com/Siv3D/Reference-JP/wiki/画像ビューアー)
 * [オーディオスペクトラム](https://github.com/Siv3D/Reference-JP/wiki/オーディオスペクトラム)
 * [マイク入力スペクトラム](https://github.com/Siv3D/Reference-JP/wiki/マイク入力スペクトラム)

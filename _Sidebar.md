@@ -50,7 +50,7 @@
 
 ### 逆引きリファレンス
 
-### サンプル
+### [サンプル](https://github.com/Siv3D/Reference-JP/wiki/サンプル)
 * [スケッチ](https://github.com/Siv3D/Reference-JP/wiki/スケッチ)
 * [画像ビューアー](https://github.com/Siv3D/Reference-JP/wiki/画像ビューアー)
 * [オーディオスペクトラム](https://github.com/Siv3D/Reference-JP/wiki/オーディオスペクトラム)

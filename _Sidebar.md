@@ -58,6 +58,7 @@
 * [文字色の反転](https://github.com/Siv3D/Reference-JP/wiki/文字色の反転)
 * [天気予報](https://github.com/Siv3D/Reference-JP/wiki/天気予報)
 * [ドットお絵かき](https://github.com/Siv3D/Reference-JP/wiki/ドットお絵かき)
+* [15パズル](https://github.com/Siv3D/Reference-JP/wiki/15パズル)
 * [ブロックくずし](https://github.com/Siv3D/Reference-JP/wiki/ブロックくずし)
 * [時計](https://github.com/Siv3D/Reference-JP/wiki/時計)
 * [シューティングゲーム](https://github.com/Siv3D/Reference-JP/wiki/シューティングゲーム)

@@ -98,7 +98,7 @@
 * [電卓](https://github.com/Siv3D/Reference-JP/wiki/電卓)
 * [手書き文字認識](https://github.com/Siv3D/Reference-JP/wiki/手書き文字認識)
 * [顔認識](https://github.com/Siv3D/Reference-JP/wiki/顔認識)
-* [Xbox360コントローラー](https://github.com/Siv3D/Reference-JP/wiki/Xbox360コントローラー)
+* [Xbox 360コントローラー](https://github.com/Siv3D/Reference-JP/wiki/Xbox 360コントローラー)
 * [Kinect v1](https://github.com/Siv3D/Reference-JP/wiki/Kinect v1)
 * [Kinect v2](https://github.com/Siv3D/Reference-JP/wiki/Kinect v2)
 * [音声合成](https://github.com/Siv3D/Reference-JP/wiki/音声合成)

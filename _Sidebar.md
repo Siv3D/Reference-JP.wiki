@@ -56,6 +56,7 @@
 * [オーディオスペクトラム](https://github.com/Siv3D/Reference-JP/wiki/オーディオスペクトラム)
 * [マイク入力スペクトラム](https://github.com/Siv3D/Reference-JP/wiki/マイク入力スペクトラム)
 * [文字色の反転](https://github.com/Siv3D/Reference-JP/wiki/文字色の反転)
+* [天気予報](https://github.com/Siv3D/Reference-JP/wiki/天気予報)
 * [ブロックくずし](https://github.com/Siv3D/Reference-JP/wiki/ブロックくずし)
 * [時計](https://github.com/Siv3D/Reference-JP/wiki/時計)
 * [シューティングゲーム](https://github.com/Siv3D/Reference-JP/wiki/シューティングゲーム)

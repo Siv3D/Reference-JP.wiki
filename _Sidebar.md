@@ -113,3 +113,9 @@
 * [イージング](https://github.com/Siv3D/Reference-JP/wiki/%E3%82%A4%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0)
 
 ### モジュール
+
+<details>
+<summary>管理用</summary>
+* [記事編集ガイドライン](https://github.com/Siv3D/Reference-JP/wiki/%E8%A8%98%E4%BA%8B%E7%B7%A8%E9%9B%86%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3)
+* [記事編集 ToDo](https://github.com/Siv3D/Reference-JP/wiki/%E8%A8%98%E4%BA%8B%E7%B7%A8%E9%9B%86-ToDo)
+</details>

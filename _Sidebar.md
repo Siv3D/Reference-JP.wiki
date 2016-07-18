@@ -2,10 +2,10 @@
 * [Home](https://github.com/Siv3D/Reference-JP/wiki)
 * [主な機能](https://github.com/Siv3D/Reference-JP/wiki/主な機能)
 * [動作環境](https://github.com/Siv3D/Reference-JP/wiki/動作環境)
-* ダウンロードとインストール
+* [ダウンロードとインストール](https://github.com/Siv3D/Reference-JP/wiki/ダウンロードとインストール)
 * [よくある質問](https://github.com/Siv3D/Reference-JP/wiki/よくある質問)
 * [ギャラリー](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー)
-* マスコットキャラクター
+* [マスコットキャラクター](https://github.com/Siv3D/Reference-JP/wiki/マスコットキャラクター)
 
 ### サポート
 * [ユーザ助け合い所](http://siv3d.jp/bbs/patio.cgi)

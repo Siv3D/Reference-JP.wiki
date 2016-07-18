@@ -8,7 +8,7 @@
 アプリケーション開発を楽しむための最良のツールです。
 <table>
 <tr>
-<td><img src="https://github.com/Siv3D/Reference-JP/raw/master/resource/gallery/NoImage.png?raw=true" width=256" height="256"></td>
+<td width="256px"><img src="https://github.com/Siv3D/Reference-JP/raw/master/resource/gallery/NoImage.png?raw=true" width=256" height="256"></td>
 <td>
 <h3>短いコード</h3>
 数行～数十行のコードでインタラクティブなアプリケーションを開発できます。短時間で結果が得られるため、大学や専門学校のプログラミング教育でも活用されています。

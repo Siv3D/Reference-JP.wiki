@@ -5,6 +5,7 @@
 * ダウンロードとインストール
 * [よくある質問](https://github.com/Siv3D/Reference-JP/wiki/よくある質問)
 * ギャラリー
+* マスコットキャラクター
 
 ### サポート
 * [ユーザ助け合い所](http://siv3d.jp/bbs/patio.cgi)

@@ -6,6 +6,7 @@
 * [よくある質問](https://github.com/Siv3D/Reference-JP/wiki/よくある質問)
 * [ギャラリー](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー)
 * [マスコットキャラクター](https://github.com/Siv3D/Reference-JP/wiki/マスコットキャラクター)
+* [更新履歴](https://github.com/Siv3D/Reference-JP/wiki/更新履歴)
 
 ### サポート
 * [ユーザ助け合い所](http://siv3d.jp/bbs/patio.cgi)

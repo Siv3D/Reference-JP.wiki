@@ -12,15 +12,15 @@
 数行～数十行のコードでインタラクティブなアプリケーションを開発できます。短時間で結果が得られるため、大学や専門学校のプログラミング教育でも活用されています。<br clear="left">
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/Feature-2.png?raw=true" width="231" height="238" align="left">
-<br><br><h3>音や画像を扱う豊富な機能</h3>
+<br><h3>音や画像を扱う豊富な機能</h3>
 音楽の再生や画像の表示、テンポやピッチの変更、波形編集、画像加工、AR マーカーの検出、Twitter への画像投稿といった様々な処理を易しいコードで実現します。<br clear="left">
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/Feature-3.png?raw=true" width="231" height="238" align="left">
-<br><br><h3>10 種類以上の入力機器</h3>
+<br><h3>10 種類以上の入力機器</h3>
 Kinect, Leap Motion, マイク、Web カメラ、ペンタブ、ゲームコントローラ、マルチタッチ、Arduino など、10 種類以上の入力機器を、2, 3 行のコードの追加で活用できます。<br clear="left">
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/Feature-4.png?raw=true" width="231" height="238" align="left">
-<br><br><h3>最新の C++ 規格</h3>
+<br><h3>最新の C++ 規格</h3>
 すべてのコードが最新の C++11/14 規格で書かれているため、Siv3D を使うことで新しい C++ の書き方を学習できます。(最新の C++ について知りたい方は こちら )<br clear="left">
 
 

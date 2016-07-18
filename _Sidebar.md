@@ -2,6 +2,7 @@
 * [Home](https://github.com/Siv3D/Reference-JP/wiki)
 * [主な機能](https://github.com/Siv3D/Reference-JP/wiki/主な機能)
 * [動作環境](https://github.com/Siv3D/Reference-JP/wiki/動作環境)
+* [ライセンス](https://github.com/Siv3D/Reference-JP/wiki/ライセンス)
 * [ダウンロードとインストール](https://github.com/Siv3D/Reference-JP/wiki/ダウンロードとインストール)
 * [よくある質問](https://github.com/Siv3D/Reference-JP/wiki/よくある質問)
 * [ギャラリー](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー)

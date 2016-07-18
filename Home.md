@@ -27,8 +27,8 @@ Kinect, Leap Motion, マイク、Web カメラ、ペンタブ、ゲームコン�
 ## 完成への最短距離  
 洗練されたコードで、あらゆるアイデアを明快に表現します。
 
-図形と文字<img src="" width="320" height="240" align="right">
-  <br clear="right">
+<img src="" width="320" height="240" align="right">
+図形と文字<br clear="right">
 ```cpp
 # include <Siv3D.hpp>
 
@@ -45,31 +45,39 @@ void Main()
 }
 ```
 
-<img src="" width="640" height="480">
+<img src="" width="320" height="240" align="right">
+図形と文字<br clear="right">
 
 
 
-<img src="" width="640" height="480">
+<img src="" width="320" height="240" align="right">
+図形と文字<br clear="right">
 
 
 
-<img src="" width="640" height="480">
+<img src="" width="320" height="240" align="right">
+図形と文字<br clear="right">
 
 
 
-<img src="" width="640" height="480">
+<img src="" width="320" height="240" align="right">
+図形と文字<br clear="right">
 
 
-<img src="" width="640" height="480">
-
-
-
-<img src="" width="640" height="480">
-
-
-<img src="" width="640" height="480">
+<img src="" width="320" height="240" align="right">
+図形と文字<br clear="right">
 
 
 
-<img src="" width="640" height="480">
+<img src="" width="320" height="240" align="right">
+図形と文字<br clear="right">
+
+
+<img src="" width="320" height="240" align="right">
+図形と文字<br clear="right">
+
+
+
+<img src="" width="320" height="240" align="right">
+図形と文字<br clear="right">
 

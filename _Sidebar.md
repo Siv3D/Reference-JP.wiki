@@ -4,7 +4,7 @@
 * [動作環境](https://github.com/Siv3D/Reference-JP/wiki/動作環境)
 * ダウンロードとインストール
 * [よくある質問](https://github.com/Siv3D/Reference-JP/wiki/よくある質問)
-* ギャラリー
+* [ギャラリー](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー)
 * マスコットキャラクター
 
 ### サポート

@@ -28,7 +28,7 @@ Kinect, Leap Motion, マイク、Web カメラ、ペンタブ、ゲームコン�
 洗練されたコードで、あらゆるアイデアを明快に表現します。
 
 <img src="" width="320" height="240" align="right">
-図形と文字<br clear="right">
+図形と文字<br clear="right">  
 ```cpp
 # include <Siv3D.hpp>
 

@@ -8,7 +8,7 @@
 
 ### サポート
 * [ユーザ助け合い所](http://siv3d.jp/bbs/patio.cgi)
-* Slack
+* [Slack](https://github.com/Siv3D/Reference-JP/wiki/Slack)
 * 開発者への連絡先
 
 ### [入門チュートリアル](https://github.com/Siv3D/Reference-JP/wiki/入門チュートリアル)

@@ -18,7 +18,7 @@ Siv3D Slack への招待メールを受け取る
 * 現在はチャンネルを自由に作成することはできません
 * 運用に関する疑問・要望などは #wg_slack チャンネルに書き込んでください
 * モバイルアプリの通知がわずらわしい場合は、通知設定をカスタマイズしましょう  
-(参考: Configuring mobile push notifications )
+(参考: <a href="https://get.slack.help/hc/en-us/articles/201398457-Mobile-push-notifications" target="_blank">Configuring mobile push notifications</a> )
 * Slack の使い方は Slack Help Center  を参照してください
 * 著しい迷惑行為を行った場合は退会させられることがあります
 

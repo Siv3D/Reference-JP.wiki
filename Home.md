@@ -6,15 +6,11 @@
 
 ## すぐに、なんでも、新しく  
 アプリケーション開発を楽しむための最良のツールです。
-<table>
-<tr>
-<td width="256px"><img src="https://github.com/Siv3D/Reference-JP/raw/master/resource/gallery/NoImage.png?raw=true" width=256" height="256"></td>
-<td>
+
+<img src="https://github.com/Siv3D/Reference-JP/raw/master/resource/gallery/NoImage.png?raw=true" width=256" height="256" align="left">
 <h3>短いコード</h3>
-<h4>数行～数十行のコードでインタラクティブなアプリケーションを開発できます。短時間で結果が得られるため、大学や専門学校のプログラミング教育でも活用されています。</h4>
-</td>
-</tr>
-</table>
+数行～数十行のコードでインタラクティブなアプリケーションを開発できます。短時間で結果が得られるため、大学や専門学校のプログラミング教育でも活用されています。<br clear="left">
+
 
 
 ## 完成への最短距離  

@@ -27,3 +27,18 @@ Kinect, Leap Motion, マイク、Web カメラ、ペンタブ、ゲームコン�
 ## 完成への最短距離  
 洗練されたコードで、あらゆるアイデアを明快に表現します。
 
+```cpp
+# include <Siv3D.hpp>
+
+void Main()
+{
+    const Font font(30);
+
+    while (System::Update())
+    {
+        Circle(Mouse::Pos(), 100).draw();
+
+        font(Mouse::Pos()).draw(50, 200, Palette::Orange);
+    }
+}
+```

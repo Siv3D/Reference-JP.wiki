@@ -1,4 +1,4 @@
-![MIDIビジュアライザー](https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/MIDIVisualizer/MIDIVisualizer.png)  
+<img alt="MIDIビジュアライザー" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/MIDIVisualizer/MIDIVisualizer.png" width="640" height="360">  
 ```cpp
 # include <Siv3D.hpp>
 

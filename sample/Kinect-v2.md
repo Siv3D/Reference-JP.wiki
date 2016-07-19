@@ -1,5 +1,5 @@
 ##デプスとボディを取得する
-![デプスとボディの取得](https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/KinectV2/KinectV2.png)  
+<img alt="デプスとボディの取得" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/KinectV2/KinectV2.png" width="480" height="399">  
 ```cpp
 # include <Siv3D.hpp>
 

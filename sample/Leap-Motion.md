@@ -1,5 +1,5 @@
 ##基本
-![基本的なLeap Motion](https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/LeapMotion/LeapMotion1.gif)  
+<img alt="基本的なLeap Motion" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/LeapMotion/LeapMotion1.gif" width="772" height="484">  
 コンパイル・実行のために以下の手順が必要です。
 * プロジェクトのプロパティ [VC++ ディレクトリ] で、Leap Motion SDK の include ディレクトリと、プロジェクトのターゲットプラットフォームに合わせて lib/x86 または lib/x64 ディレクトリへのパスを設定する
 * 実行ファイルのカレントディレクトリに Leap.dll を配置する
@@ -59,7 +59,7 @@ void Main()
 }
 ```
 ##骨格を表示
-![骨格を表示したLeap Motion](https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/LeapMotion/LeapMotion2.png)
+<img alt="骨格を表示したLeap Motion" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/LeapMotion/LeapMotion2.png" width="800" height="500">
 ```cpp
 # include <Siv3D.hpp>
 # include <Siv3DAddon/LeapMotion.hpp>

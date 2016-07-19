@@ -1,4 +1,4 @@
-![Glitch](https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/Glitch/Glitch.png)  
+<img alt="Glitch" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/Glitch/Glitch.png" width="480" height="320">  
 JPEGデータを部分的に破壊して画像にエラーが起こったように表示します。
 ```cpp
 #include <Siv3D.hpp>

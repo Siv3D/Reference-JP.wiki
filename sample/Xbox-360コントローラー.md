@@ -1,4 +1,4 @@
-![Xbox360コントローラー](https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/Xbox360Controller/Xbox360Controller.png)  
+<img alt="Xbox360コントローラー" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/Xbox360Controller/Xbox360Controller.png" width="640" height="480">  
 ```cpp
 # include <Siv3D.hpp>
 

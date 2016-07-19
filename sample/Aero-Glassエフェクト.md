@@ -1,4 +1,4 @@
-![Aero Glassエフェクト](https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/AeroGlass/AeroGlass.png)  
+<img alt="Aero Glassエフェクト" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/AeroGlass/AeroGlass.png" width="640" height="480">  
 ```cpp
 # include <Siv3D.hpp>
 

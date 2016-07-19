@@ -1,4 +1,4 @@
-![MIDIシーケンサー](https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/MIDISequencer/MIDISequencer.png)  
+<img alt="MIDIシーケンサー" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/MIDISequencer/MIDISequencer.png" width="480" height="480">  
 ```cpp
 # include <Siv3D.hpp>
 

@@ -1,5 +1,5 @@
 ##基本
-![Polygon to Mesh](https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/PolygonToMesh/PolygonToMesh1.png)  
+<img alt="Polygon to Mesh" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/PolygonToMesh/PolygonToMesh1.png" width="640" height="480">  
 ```cpp
 # include <Siv3D.hpp>
 
@@ -26,7 +26,7 @@ void Main()
 }
 ```
 ##Image to Mesh
-![Image to Mesh](https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/PolygonToMesh/PolygonToMesh2.png)
+<img alt="Image to Mesh" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/PolygonToMesh/PolygonToMesh2.png" width="640" height="480">
 白黒画像の白い部分を使って Polygon を作成し、その Polygon から MeshData を作成します。  
 白黒画像に幅が1pxの細い点や線が含まれている場合、エラーになります。
 ```cpp

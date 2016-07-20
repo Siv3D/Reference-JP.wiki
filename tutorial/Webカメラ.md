@@ -211,4 +211,4 @@ void Main()
 }
 ```
 
-[← 前の章へ戻る](https://github.com/Siv3D/Reference-JP/wiki/画像編集)　|　[- 目次 -](https://github.com/Siv3D/Reference-JP/wiki/入門チュートリアル)　|　[次の章へ進む →](https://github.com/Siv3D/Reference-JP/wiki/Webカメラ)
+[← 前の章へ戻る](https://github.com/Siv3D/Reference-JP/wiki/画像編集)　|　[- 目次 -](https://github.com/Siv3D/Reference-JP/wiki/入門チュートリアル)　|　[次の章へ進む →](https://github.com/Siv3D/Reference-JP/wiki/マイク入力)

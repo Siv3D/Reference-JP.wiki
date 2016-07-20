@@ -237,7 +237,7 @@ void Main()
 ```
 
 ## 再生位置を取得する
-![再生位置を取得する](https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Midi/pos.png "再生位置を取得する")  
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Midi/pos.png?raw=true" width="640" height="480">  
 ```cpp
 # include <Siv3D.hpp>
 
@@ -267,7 +267,7 @@ void Main()
 ```
 
 ## 再生位置を変更する
-![再生位置を変更する](https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Midi/setpos.png "再生位置を変更する")  
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Midi/setpos.png?raw=true" width="640" height="480">  
 ```cpp
 # include <Siv3D.hpp>
 
@@ -313,7 +313,7 @@ void Main()
 ```
 
 ## ループ再生する
-![ループ再生する](https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Midi/playloop.png "ループ再生する")  
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Midi/playloop.png?raw=true" width="640" height="480">  
 ```cpp
 # include <Siv3D.hpp>
 

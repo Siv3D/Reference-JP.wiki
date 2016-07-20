@@ -1,5 +1,5 @@
 ## 利用可能な Web カメラの一覧を取得する
-![利用可能な Web カメラの一覧を取得する](https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Webcam/enumerate.png "利用可能な Web カメラの一覧を取得する")  
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Webcam/enumerate.png?raw=true" width="640" height="480">  
 ```cpp
 # include <Siv3D.hpp>
 

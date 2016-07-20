@@ -59,7 +59,7 @@ void Main()
 ```
 
 ## INI ファイルの更新を検知する
-![INI ファイルの更新を検知する](https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Text-data/ini.gif "INI ファイルの更新を検知する")  
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Text-data/ini.gif?raw=true" width="640" height="480">  
 ```cpp
 # include <Siv3D.hpp>
 
@@ -163,7 +163,7 @@ void Main()
 ```
 
 ## CSV ファイルの更新を検知する
-![CSV ファイルの更新を検知する](https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Text-data/csv.gif "CSV ファイルの更新を検知する")  
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Text-data/csv.gif?raw=true" width="640" height="480">  
 ```cpp
 # include <Siv3D.hpp>
 

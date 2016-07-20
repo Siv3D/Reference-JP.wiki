@@ -1,3 +1,5 @@
+
+
 ## 最小限のプログラム
 
 Siv3D のロゴを表示してすぐに終了する、一番短くて簡単なプログラムです。
@@ -12,7 +14,7 @@ void Main()
 ```
 
 ## ウィンドウを表示しよう
-![ウィンドウ](https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Getting-started-with-siv3d/window.png "ウィンドウを表示しよう")  
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Getting-started-with-siv3d/window.png?raw=true" width="642" height="512">  
 **メインループ** `while (System::Update())` を書くと、**ウィンドウが閉じられる** か、**Esc キーが押される** までアプリケーションが実行され続けます。  
 メインループは 1 フレームで 1 周、一般的なパソコンでは 1 秒間に最大 60 周実行されます。  
 メインループ内にプログラムを書くことで、毎フレーム継続して絵を表示したり、入力を処理したりできます。
@@ -30,7 +32,7 @@ void Main()
 ```
 
 ## 画面の座標
-![画面の座標](https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Getting-started-with-siv3d/window-coord.png "画面の座標")  
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Getting-started-with-siv3d/window-coord.png?raw=true" width="682" height="552">  
 ウィンドウ内の黒い部分が画面（**クライアント領域**）です。  
 Siv3D ではクライアント領域に図形や画像を表示できます。  
 クライアント領域上の位置を表す **座標系** は、**右方向が +X** , **下方向が +Y** です。  
@@ -38,7 +40,7 @@ Siv3D ではクライアント領域に図形や画像を表示できます。
 したがって、一番左上の座標は (0,0)、右下の座標は (639,479) になります。  
 
 ## 動かそう
-![動かそう](https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Getting-started-with-siv3d/mouse.gif "動かそう")   
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Getting-started-with-siv3d/mouse.gif?raw=true" width="640" height="480">   
 マウスカーソルに従って白い円が動くプログラムです。  
 マウスカーソルの座標がオレンジ色の文字で表示されます。  
 詳しい仕組みは次の章以降で説明されます。  
@@ -60,7 +62,7 @@ void Main()
 ```
 
 ## カラフルにしよう
-![カラフルにしよう](https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Getting-started-with-siv3d/colors.gif "カラフルにしよう")   
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Getting-started-with-siv3d/colors.gif?raw=true" width="640" height="480">   
 回転するカラフルな正方形を描いてみましょう。  
 詳しい仕組みは次の章以降で説明されます。  
 
@@ -162,7 +164,7 @@ L"あいうえお", L"Hello, world!", L'A', L'3'
 ```
 のように、文字や文字列のクオーテーションの前に `L` を置きます。  
 ワイド文字はひらがなや漢字を wchar 型 1 要素で表現できるため、日本語を簡単に扱えます。  
-![ワイド文字って何？](https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Getting-started-with-siv3d/wchar.png "ワイド文字って何？")   
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Getting-started-with-siv3d/wchar.png?raw=true" width="640" height="480">   
 ```cpp
 # include <Siv3D.hpp>
 

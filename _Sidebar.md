@@ -54,7 +54,7 @@
 * [横スクロールゲームを作ろう](https://github.com/Siv3D/Reference-JP/wiki/%E6%A8%AA%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86)
 
 ### 逆引きリファレンス
-* [スケッチ](https://github.com/Siv3D/Reference-JP/wiki/逆引きリファレンス)
+* [逆引きリファレンス](https://github.com/Siv3D/Reference-JP/wiki/逆引きリファレンス)
 
 ### 表現テクニック集
 * [テキスト表示](https://github.com/Siv3D/Reference-JP/wiki/テキスト表示)

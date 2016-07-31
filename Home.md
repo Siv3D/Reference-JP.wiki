@@ -48,21 +48,134 @@ void Main()
 <img src="" width="320" height="240" align="left">
 ペイント<br clear="left">
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+	Image image(Window::Size(), Palette::White);
 
+	DynamicTexture texture(image);
+
+	while (System::Update())
+	{
+		if (Input::MouseL.pressed)
+		{
+			Line(Mouse::PreviousPos(), Mouse::Pos())
+				.overwrite(image, 8, Palette::Orange);
+
+			texture.fill(image);
+		}
+
+		texture.draw();
+	}
+}
 ```
 
 <img src="" width="320" height="240" align="left">
 ブロックくずし<br clear="left">
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+	const Size blockSize(40, 20);
+	const double speed = 8.0;
+	Rect wall(60, 10);
+	Circle ball(320, 400, 8);
+	Vec2 ballSpeed(0, -speed);
 
+	Array<Rect> blocks;
+	for (auto p : step({ Window::Width() / blockSize.x , 5 }))
+	{
+		blocks.emplace_back((p*blockSize).moveBy(0, 60), blockSize);
+	}
+
+	while (System::Update())
+	{
+		ball.moveBy(ballSpeed);
+		wall.setCenter(Mouse::Pos().x, 420);
+
+		for (auto it = blocks.begin(); it != blocks.end(); ++it)
+		{
+			if (it->intersects(ball))
+			{
+				(it->bottom.intersects(ball) || it->top.intersects(ball)
+					? ballSpeed.y : ballSpeed.x) *= -1;
+
+				blocks.erase(it);
+				break;
+			}
+		}
+
+		for (auto const& block : blocks)
+		{
+			block.stretched(-1).draw(HSV(block.y - 40));
+		}
+
+		if (ball.y < 0 && ballSpeed.y <  0)
+		{
+			ballSpeed.y *= -1;
+		}
+
+		if ((ball.x < 0 && ballSpeed.x < 0) || (Window::Width() < ball.x && ballSpeed.x > 0))
+		{
+			ballSpeed.x *= -1;
+		}
+
+		if (ballSpeed.y > 0 && wall.intersects(ball))
+		{
+			ballSpeed = Vec2((ball.x - wall.center.x) / 8, -ballSpeed.y).setLength(speed);
+		}
+
+		ball.draw();
+		wall.draw();
+	}
+}
 ```
 
 <img src="" width="320" height="240" align="left">
 対象定規<br clear="left">
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+	const int32 N = 12;
+
+	Image image(Window::Size(), Color(20, 40, 60));
+
+	DynamicTexture texture(image);
+
+	Mouse::SetTransform(Mat3x2::Translate(Window::Center()));
+
+	while (System::Update())
+	{
+		if (Input::MouseL.pressed)
+		{
+			for (auto i : step(N))
+			{
+				Circular cs[2] = { Input::MouseL.clicked ? Mouse::Pos() : Mouse::PreviousPos(), Mouse::Pos() };
+
+				for (auto& c : cs)
+				{
+					c.theta = i % 2 ? -c.theta - TwoPi / N * (i - 1) : c.theta + TwoPi / N * i;
+				}
+
+				Line(cs[0], cs[1]).moveBy(Window::Center()).overwrite(image, 2, HSV(System::FrameCount(), 0.5, 1.0));
+			}
+
+			texture.tryFill(image);
+		}
+		else if (Input::MouseR.clicked)
+		{
+			image.fill(Color(20, 40, 60));
+
+			texture.fill(image);
+		}
+
+		texture.draw();
+	}
+}
 ```
 
 <img src="" width="320" height="240" align="left">

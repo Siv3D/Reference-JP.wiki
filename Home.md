@@ -179,6 +179,7 @@ void Main()
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top5.gif?raw=true" width="320" height="240" align="left">
 イラストから顔を検出<br clear="left">
+イラスト提供: [古古米](http://www.pixiv.net/member.php?id=583587) さん
 ```cpp
 # include <Siv3D.hpp>
 

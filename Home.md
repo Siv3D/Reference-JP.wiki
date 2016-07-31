@@ -241,13 +241,60 @@ void Main()
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top7.gif?raw=true" width="320" height="240" align="left">
 Kinect<br clear="left">
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+	KinectV2::Start();
 
+	DynamicTexture depthTexture;
+
+	std::array<Optional<KinectV2Body>, 6> bodies;
+
+	while (System::Update())
+	{
+		if (KinectV2::HasNewDepthFrame())
+		{
+			KinectV2::GetDepthFrame(depthTexture);
+		}
+
+		if (KinectV2::HasNewBodyFrame())
+		{
+			KinectV2::GetBodyFrame(bodies);
+		}
+
+		depthTexture.draw();
+
+		for (const auto& body : bodies)
+		{
+			if (body)
+			{
+				for (const auto& joint : body->joints)
+				{
+					Circle(joint.depthSpacePos, 15).drawFrame(6.0, 0.0, Palette::Red);
+				}
+			}
+		}
+	}
+}
 ```
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top8.gif?raw=true" width="320" height="240" align="left">
 地球<br clear="left">
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+	const Texture texture(L"Example/Earth.jpg", TextureDesc::For3D);
 
+	while (System::Update())
+	{
+		Graphics3D::FreeCamera();
+
+		const double yaw = Time::GetMillisec() * -0.0001;
+
+		Sphere(10, Quaternion::Yaw(yaw).roll(-23.4_deg)).draw(texture);
+	}
+}
 ```

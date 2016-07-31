@@ -54,11 +54,12 @@
 * [横スクロールゲームを作ろう](https://github.com/Siv3D/Reference-JP/wiki/%E6%A8%AA%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86)
 
 ### 逆引きリファレンス
+* [スケッチ](https://github.com/Siv3D/Reference-JP/wiki/逆引きリファレンス)
 
 ### 表現テクニック集
-* [テキスト表示](https://github.com/Siv3D/Reference-JP/wiki/%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E8%A1%A8%E7%A4%BA)
-* [イージング](https://github.com/Siv3D/Reference-JP/wiki/%E3%82%A4%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0)
-* [ポーズと終了](https://github.com/Siv3D/Reference-JP/wiki/%E3%83%9D%E3%83%BC%E3%82%BA%E3%81%A8%E7%B5%82%E4%BA%86)
+* [テキスト表示](https://github.com/Siv3D/Reference-JP/wiki/テキスト表示)
+* [イージング](https://github.com/Siv3D/Reference-JP/wiki/イージング)
+* [ポーズと終了](https://github.com/Siv3D/Reference-JP/wiki/ポーズと終了)
 
 ### [サンプル](https://github.com/Siv3D/Reference-JP/wiki/サンプル)
 * [スケッチ](https://github.com/Siv3D/Reference-JP/wiki/スケッチ)

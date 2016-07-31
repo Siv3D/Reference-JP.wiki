@@ -27,7 +27,7 @@ Kinect, Leap Motion, マイク、Web カメラ、ペンタブ、ゲームコン�
 ## 完成への最短距離  
 洗練されたコードで、あらゆるアイデアを明快に表現します。
 
-<img src="" width="320" height="240" align="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top1.gif?raw=true" width="320" height="240" align="left">
 図形と文字<br clear="left">
 ```cpp
 # include <Siv3D.hpp>
@@ -45,7 +45,7 @@ void Main()
 }
 ```
 
-<img src="" width="320" height="240" align="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top2.gif?raw=true" width="320" height="240" align="left">
 ペイント<br clear="left">
 ```cpp
 # include <Siv3D.hpp>
@@ -70,7 +70,7 @@ void Main()
 }
 ```
 
-<img src="" width="320" height="240" align="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top3.gif?raw=true" width="320" height="240" align="left">
 ブロックくずし<br clear="left">
 ```cpp
 # include <Siv3D.hpp>
@@ -132,7 +132,7 @@ void Main()
 }
 ```
 
-<img src="" width="320" height="240" align="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top4.gif?raw=true" width="320" height="240" align="left">
 対象定規<br clear="left">
 ```cpp
 # include <Siv3D.hpp>
@@ -177,11 +177,41 @@ void Main()
 }
 ```
 
-<img src="" width="320" height="240" align="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top5.gif?raw=true" width="320" height="240" align="left">
 イラストから顔を検出<br clear="left">
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+	Texture texture;
 
+	Array<Rect> faces;
+
+	while (System::Update())
+	{
+		if (Dragdrop::HasItems())
+		{
+			if (Image image{ Dragdrop::GetFilePaths()[0] })
+			{
+				faces = Imaging::DetectFaces(image, CascadeType::Anime);
+
+				texture = Texture(image);
+
+				Window::Resize(texture.size);
+			}
+		}
+
+		texture.draw();
+
+		const double a = Sin(Time::GetMillisec() * 0.005) * 0.5 + 0.5;
+
+		for (const auto& face : faces)
+		{
+			face.drawFrame(3, 3, ColorF(Palette::Red, a));
+		}
+	}
+}
 ```
 
 <img src="" width="320" height="240" align="left">

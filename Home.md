@@ -60,8 +60,7 @@ void Main()
 	{
 		if (Input::MouseL.pressed)
 		{
-			Line(Mouse::PreviousPos(), Mouse::Pos())
-				.overwrite(image, 8, Palette::Orange);
+			Line(Mouse::PreviousPos(), Mouse::Pos()).overwrite(image, 8, Palette::Orange);
 
 			texture.fill(image);
 		}

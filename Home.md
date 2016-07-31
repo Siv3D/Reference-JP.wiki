@@ -215,21 +215,37 @@ void Main()
 }
 ```
 
-<img src="" width="320" height="240" align="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top6.gif?raw=true" width="320" height="240" align="left">
 オーディオスペクトラム<br clear="left">
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+	const Sound sound = Dialog::OpenSound();
 
+	sound.play();
+
+	while (System::Update())
+	{
+		const auto fft = FFT::Analyze(sound);
+
+		for (auto i : step(320))
+		{
+			RectF(i * 2, Window::Height(), 2, -Pow(fft.buffer[i], 0.6) * 1000).draw(HSV(240 - i));
+		}
+	}
+}
 ```
 
-<img src="" width="320" height="240" align="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top7.gif?raw=true" width="320" height="240" align="left">
 Kinect<br clear="left">
 ```cpp
 
 
 ```
 
-<img src="" width="320" height="240" align="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top8.gif?raw=true" width="320" height="240" align="left">
 地球<br clear="left">
 ```cpp
 

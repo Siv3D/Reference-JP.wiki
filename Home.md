@@ -21,7 +21,7 @@ Kinect, Leap Motion, マイク、Web カメラ、ペンタブ、ゲームコン�
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/Feature-4.png?raw=true" width="231" height="238" align="left">
 <br><h3>最新の C++ 規格</h3>
-すべてのコードが最新の C++11/14 規格で書かれているため、Siv3D を使うことで新しい C++ の書き方を学習できます。(最新の C++ について知りたい方は こちら )<br clear="left">
+すべてのコードが最新の C++11/14 規格で書かれているため、Siv3D を使うことで新しい C++ の書き方を学習できます。(最新の C++ について知りたい方は [こちら](http://www.slideshare.net/Reputeless/c11c14))<br clear="left">
 
 
 ## 完成への最短距離  

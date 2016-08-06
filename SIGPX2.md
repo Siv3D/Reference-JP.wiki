@@ -397,7 +397,15 @@ void Main()
 ## Say
 
 ```cpp
+void Main()
+{
+    Say("みなさんこんにちは。ここは東京です。");
+	
+    while (System::Update())
+    {
 
+    }
+}
 ```
 
 ## ブロックくずし

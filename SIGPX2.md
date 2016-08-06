@@ -5,7 +5,19 @@
 ## 1. 図形とマウス
 
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+    const Font font(30);
+
+    while (System::Update())
+    {
+        Circle(Mouse::Pos(), 100).draw();
+
+        font(Mouse::Pos()).draw(50, 200, Palette::Orange);
+    }
+}
 ```
 
 ## 2. マイク FFT
@@ -19,12 +31,7 @@ void Main()
 
     const Font font(30);
 
-    Recorder recorder;
-
-    if (!recorder.open(0, 5s, RecordingFormat::S44100, true))
-    {
-        return;
-    }
+    Recorder recorder(0, 5s, RecordingFormat::S44100, true);
 
     if (!recorder.start())
     {
@@ -52,7 +59,41 @@ void Main()
 ## 3. AR
 
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+	Webcam webcam(0);
+	webcam.start();
+	webcam.startAR();
+
+	DynamicTexture texture;
+	Array<ARMarker> markers;
+
+	const Font font(40, Typeface::Bold);
+
+	while (System::Update())
+	{
+		if (webcam.hasNewFrame())
+		{
+			webcam.getFrame(texture);
+		}
+
+		if (webcam.hasNewMarkers())
+		{
+			webcam.getMarkers(markers);
+		}
+
+		texture.draw();
+
+		for (const auto& marker : markers)
+		{
+			marker.quad.drawFrame(4, Palette::Red);
+
+			font(marker.id).drawCenter(marker.screenPos, Palette::Red);
+		}
+	}
+}
 ```
 
 ## 4. Siv3D-kun

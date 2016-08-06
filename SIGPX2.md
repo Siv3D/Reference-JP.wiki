@@ -23,25 +23,241 @@
 ## 4. Siv3D-kun
 
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+	double max_distance = 4.0;
+
+	GUI gui(GUIStyle::Default);
+	gui.addln(L"max_distance", GUISlider::Create(0.5, 40.0, max_distance, 300));
+	gui.addln(L"vertices", GUIText::Create(L""));
+	gui.addln(L"original", GUIText::Create(L""));
+	gui.setPos(280, 20);
+
+	const Image image(L"Example/siv3d-kun.png");
+
+	// アルファ値を使うか、白黒を使うか
+	const bool useAlpha = true;
+
+	const Polygon polygon = Imaging::FindExternalContour(image, useAlpha);
+
+	Polygon simplifiedPolygon = polygon.simplified(gui.slider(L"max_distance").value);
+
+	const Texture texture(image);
+
+	const Circle circle(350, 250, 15);
+
+	while (System::Update())
+	{
+		if (gui.slider(L"max_distance").hasChanged)
+		{
+			max_distance = gui.slider(L"max_distance").value;
+
+			simplifiedPolygon = polygon.simplified(max_distance);
+		}
+
+		texture.draw(Alpha(120));
+
+		gui.text(L"vertices").text = Format(simplifiedPolygon.num_vertices, L" 頂点\tmax_distance : ", max_distance);
+
+		gui.text(L"original").text = Format(L"オリジナル : ", polygon.num_vertices, L" 頂点");
+
+		simplifiedPolygon.drawWireframe(1.0, Palette::Yellowgreen);
+
+		const Polygon movedPolygon = simplifiedPolygon.movedBy(Mouse::Pos() - simplifiedPolygon.boundingRect.center);
+
+		const Color color = Alpha(movedPolygon.intersects(circle) ? 150 : 50);
+
+		circle.draw(Palette::Red);
+
+		movedPolygon.draw(color);
+	}
+}
 ```
 
 ## 5. ツイート投稿
 
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+    Graphics::SetBackground(Color(160, 200, 100));
+
+    // Consumer Key (API Key)
+    const String API_key = L"XXXXXXXXXXXXXXXXXXXXXXXXXXXX";
+
+    // Consumer Secret (API Secret)
+    const String API_secret = L"XXXXXXXXXXXXXXXXXXXXXXXXXXXX";
+
+    TwitterClient twitter(API_key, API_secret);
+    twitter.openTokenPage();
+
+    GUI guiAuth(GUIStyle::Default);
+    guiAuth.setTitle(L"PIN の入力");
+    guiAuth.addln(L"PIN", GUITextField::Create(7));
+    guiAuth.add(L"auth", GUIButton::Create(L"認証"));
+    guiAuth.setPos(40, 40);
+
+    GUI guiTweet(GUIStyle::Default);
+    guiTweet.setTitle(L"ツイート");
+    guiTweet.addln(L"text", GUITextArea::Create(6, 24, 140, false));
+    guiTweet.add(L"tweet", GUIButton::Create(L"ツイート"));
+    guiTweet.setPos(40, 200);
+
+    while (System::Update())
+    {
+        guiAuth.button(L"auth").enabled = (guiAuth.textField(L"PIN").text.length == 7);
+        guiTweet.button(L"tweet").enabled = !guiTweet.textArea(L"text").text.isEmpty;
+
+        if (guiAuth.button(L"auth").pushed && twitter.verifyPIN(guiAuth.textField(L"PIN").text))
+        {
+            guiAuth.release();
+            guiTweet.textArea(L"text").enabled = true;
+        }
+
+        if (guiTweet.button(L"tweet").pushed)
+        {
+            twitter.tweet(guiTweet.textArea(L"text").text);
+            guiTweet.textArea(L"text").setText(L"");
+        }
+    }
+}
 ```
 
 ## 6. 3D Plot
 
 ```cpp
+# include <Siv3D.hpp>
 
+void Plot3D(const ParsedExpression& f, MeshData& meshData)
+{
+	for (auto& v : meshData.vertices)
+	{
+		v.position.y = static_cast<float>(f.evaluateOpt({
+			{ L"x", v.position.x },{ L"y", v.position.z } }).value_or(0.0));
+	}
+
+	meshData.computeNormals();
+}
+
+void Main()
+{
+	Window::Resize(800, 600);
+	Graphics::SetBackground(Color(120, 180, 160));
+
+	const String defaultExpression = L"5 * sin(sqrt(x^2+y^2)+0.0001) / (sqrt(x^2+y^2)+0.0001)";
+	MeshData meshData = MeshData::Grid(25, 100);
+	Plot3D(ParsedExpression(defaultExpression), meshData);
+	DynamicMesh mesh(meshData);
+
+	GUI gui(GUIStyle::Default);
+	gui.addln(L"exp", GUITextArea::Create(2, 32));
+	gui.add(L"grid", GUIToggleSwitch::Create(L"グリッド非表示", L"グリッド表示", false));
+	gui.textArea(L"exp").setText(defaultExpression);
+
+	while (System::Update())
+	{
+		if (!gui.textArea(L"exp").active)
+		{
+			Graphics3D::FreeCamera();
+		}
+
+		if (gui.textArea(L"exp").hasChanged)
+		{
+			if (const ParsedExpression exp{ gui.textArea(L"exp").text })
+			{
+				gui.textArea(L"exp").style.color = Palette::Black;
+				Plot3D(exp, meshData);
+				mesh.fillVertices(meshData.vertices);
+			}
+			else
+			{
+				gui.textArea(L"exp").style.color = Palette::Red;
+			}
+		}
+
+		if (mesh)
+		{
+			if (gui.toggleSwitch(L"grid").isRight)
+			{
+				RasterizerState raster = RasterizerState::WireframeCullBack;
+				raster.depthBias = 10000;
+				Graphics3D::SetRasterizerState(raster);
+
+				mesh.draw(Palette::Black);
+
+				Graphics3D::SetRasterizerState(RasterizerState::Default3D);
+			}
+
+			mesh.draw();
+		}
+	}
+}
 ```
 
 ## 7. 手書き文字認識
 
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+	const HandwritingRecognizer recognizer(L"Example/Hiragana.model");
+	const Font font(34);
+
+	Image image(400, 400, Palette::White);
+
+	DynamicTexture texture(image);
+
+	Array<Array<Point>> pointsList;
+
+	while (System::Update())
+	{
+		texture.draw();
+
+		if (Input::MouseL.pressed)
+		{
+			if (Input::MouseL.clicked)
+			{
+				pointsList.emplace_back();
+			}
+
+			pointsList.back().push_back(Mouse::Pos());
+
+			const Point from = Input::MouseL.clicked ? Mouse::Pos() : Mouse::PreviousPos();
+
+			Line(from, Mouse::Pos()).overwrite(image, 8, Palette::Blue);
+
+			texture.fill(image);
+		}
+
+		if (Input::MouseR.clicked)
+		{
+			pointsList.clear();
+
+			image.fill(Palette::White);
+
+			texture.fill(image);
+		}
+
+		const auto results = recognizer.recognize(image.size, pointsList);
+
+		for (auto i : step(int(results.size())))
+		{
+			const String text = results[i].character;
+
+			const double score = results[i].score;
+
+			const Rect rect(440, 20 + i * 70, 120, 60);
+
+			rect.draw(HSV(40, 1.0, Saturate(score + 1.0)));
+
+			font(text).drawCenter(rect.center, Palette::Black);
+		}
+	}
+}
 ```
 
 ## 8. Glitch

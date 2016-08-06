@@ -96,59 +96,50 @@ void Main()
 }
 ```
 
-## 4. Siv3D-kun
+## 4. 対称定規
 
 ```cpp
 # include <Siv3D.hpp>
 
 void Main()
 {
-	double max_distance = 4.0;
+    Window::Resize(720, 720);
 
-	GUI gui(GUIStyle::Default);
-	gui.addln(L"max_distance", GUISlider::Create(0.5, 40.0, max_distance, 300));
-	gui.addln(L"vertices", GUIText::Create(L""));
-	gui.addln(L"original", GUIText::Create(L""));
-	gui.setPos(280, 20);
+    const int32 N = 12;
 
-	const Image image(L"Example/siv3d-kun.png");
+    Image image(Window::Size(), Color(20, 40, 60));
 
-	// アルファ値を使うか、白黒を使うか
-	const bool useAlpha = true;
+    DynamicTexture texture(image);
 
-	const Polygon polygon = Imaging::FindExternalContour(image, useAlpha);
+    Mouse::SetTransform(Mat3x2::Translate(Window::Center()));
 
-	Polygon simplifiedPolygon = polygon.simplified(gui.slider(L"max_distance").value);
+    while (System::Update())
+    {
+        if (Input::MouseL.pressed)
+        {
+            for (auto i : step(N))
+            {
+                Circular cs[2] = { Input::MouseL.clicked ? Mouse::Pos() : Mouse::PreviousPos(), Mouse::Pos() };
 
-	const Texture texture(image);
+                for (auto& c : cs)
+                {
+                    c.theta = i % 2 ? -c.theta - TwoPi / N * (i - 1) : c.theta + TwoPi / N * i;
+                }
 
-	const Circle circle(350, 250, 15);
+                Line(cs[0], cs[1]).moveBy(Window::Center()).overwrite(image, 2, HSV(System::FrameCount(), 0.5, 1.0));
+            }
 
-	while (System::Update())
-	{
-		if (gui.slider(L"max_distance").hasChanged)
-		{
-			max_distance = gui.slider(L"max_distance").value;
+            texture.tryFill(image);
+        }
+        else if (Input::MouseR.clicked)
+        {
+            image.fill(Color(20, 40, 60));
 
-			simplifiedPolygon = polygon.simplified(max_distance);
-		}
+            texture.fill(image);
+        }
 
-		texture.draw(Alpha(120));
-
-		gui.text(L"vertices").text = Format(simplifiedPolygon.num_vertices, L" 頂点\tmax_distance : ", max_distance);
-
-		gui.text(L"original").text = Format(L"オリジナル : ", polygon.num_vertices, L" 頂点");
-
-		simplifiedPolygon.drawWireframe(1.0, Palette::Yellowgreen);
-
-		const Polygon movedPolygon = simplifiedPolygon.movedBy(Mouse::Pos() - simplifiedPolygon.boundingRect.center);
-
-		const Color color = Alpha(movedPolygon.intersects(circle) ? 150 : 50);
-
-		circle.draw(Palette::Red);
-
-		movedPolygon.draw(color);
-	}
+        texture.draw();
+    }
 }
 ```
 

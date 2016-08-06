@@ -380,7 +380,23 @@ void Main()
 ## ペイント
 
 ```cpp
+void Main()
+{
+	Image image(Window::Size(), Palette::White);
+	DynamicTexture texture(image);
 
+	while (System::Update())
+	{
+		if (Input::MouseL.pressed)
+		{
+			Line(Mouse::PreviousPos(), Mouse::Pos()).overwrite(image, 8, Palette::Orange);
+
+			texture.fill(image);
+		}
+
+		texture.draw();
+	}
+}
 ```
 
 ## Say
@@ -392,7 +408,75 @@ void Main()
 ## ブロックくずし
 
 ```cpp
+void Main()
+{
+	const Point blockSize(40, 20);
+	Array<Rect> blocks;
 
+	for (int y = 0; y < 5; ++y)
+	{
+		for (int x = 0; x <600 / blockSize.x; ++x)
+		{
+			blocks.push_back(
+			 Rect(blockSize.x * x, 60 + blockSize.y * y, blockSize));
+		}
+	}
+
+	const double speed = 8.0;
+	Vec2 ballSpeed(0, -speed);
+	Rect wall(60, 10);
+	Circle ball(320, 420, 8) ;
+
+	while (System::Update())
+	{
+		ball.moveBy(ballSpeed);
+		wall.setCenter(Mouse::Pos().x, 480);
+
+		for (uint i = 0; i < blocks.size(); ++i)
+		{
+			if (blocks[i].intersects(ball))
+			{
+				if (blocks[i].bottom.intersects(ball)
+				 || blocks[i].top.intersects(ball))
+				{
+					ballSpeed.y *= -1;
+				}
+				else
+				{
+					ballSpeed.x *= -1;					
+				}
+
+				blocks.removeAt(i);
+				break;
+			}
+		}
+
+		for (uint i = 0; i < blocks.size(); ++i)
+		{
+			blocks[i].stretched(-1).draw(HSV(blocks[i].y - 40));
+		}
+
+		if (ball.y < 0 && ballSpeed.y < 0)
+		{
+			ballSpeed.y *= -1;
+		}
+
+		if ((ball.x < 0 && ballSpeed.x < 0)
+		 || (600 < ball.x&& ballSpeed.x > 0))
+		{
+			ballSpeed.x *= -1;
+		} 
+
+		if (ballSpeed.y > 0 && wall.intersects(ball))
+		{
+			ballSpeed = Vec2((ball.x - wall.center.x) / 8,
+			 -ballSpeed.y).setLength(speed);
+		}
+
+		ball.draw();
+		wall.draw();
+	}
+}
 ```
 
 

@@ -377,20 +377,21 @@ void Main()
 ```cpp
 void Main()
 {
-	Image image(Window::Size(), Palette::White);
-	DynamicTexture texture(image);
+    Image image(Window::Size(), Palette::White);
+    DynamicTexture texture(image);
 
-	while (System::Update())
-	{
-		if (Input::MouseL.pressed)
-		{
-			Line(Mouse::PreviousPos(), Mouse::Pos()).overwrite(image, 8, Palette::Orange);
+    while (System::Update())
+    {
+        if (Input::MouseL.pressed)
+        {
+            Line(Mouse::PreviousPos(), Mouse::Pos())
+				.overwrite(image, 8, Palette::Orange);
 
-			texture.fill(image);
-		}
+            texture.fill(image);
+        }
 
-		texture.draw();
-	}
+        texture.draw();
+    }
 }
 ```
 

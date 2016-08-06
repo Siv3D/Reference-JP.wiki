@@ -238,7 +238,7 @@ void Main()
 }
 ```
 
-<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top7.gif?raw=true" width="320" height="240" align="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top7.png?raw=true" width="320" height="240" align="left">
 Kinect<br clear="left">
 ```cpp
 # include <Siv3D.hpp>

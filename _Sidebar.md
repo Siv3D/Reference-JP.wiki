@@ -53,7 +53,7 @@
 * [逆引きリファレンス](https://github.com/Siv3D/Reference-JP/wiki/逆引きリファレンス)
 
 ### [学習コース](https://github.com/Siv3D/Reference-JP/wiki/%E5%AD%A6%E7%BF%92%E3%82%B3%E3%83%BC%E3%82%B9)
-* [音楽プレイヤーを作ろう](https://github.com/Siv3D/Reference-JP/wiki/%E9%9F%B3%E6%A5%BD%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86)
+* [音楽プレイヤーを作ろう](http://qiita.com/Reputeless/items/112dbac6bafe837ea3c7)
 * [横スクロールゲームを作ろう](https://github.com/Siv3D/Reference-JP/wiki/%E6%A8%AA%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86)
 
 ### 表現テクニック集

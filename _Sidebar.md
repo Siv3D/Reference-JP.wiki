@@ -8,6 +8,7 @@
 * [ギャラリー](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー)
 * [マスコットキャラクター](https://github.com/Siv3D/Reference-JP/wiki/マスコットキャラクター)
 * [更新履歴](https://github.com/Siv3D/Reference-JP/wiki/更新履歴)
+* [リファレンスの修正・寄稿](https://github.com/Siv3D/Reference-JP/wiki/リファレンスの修正・寄稿)
 
 ### サポート
 * [ユーザ助け合い所](http://siv3d.jp/bbs/patio.cgi)
@@ -54,7 +55,7 @@
 
 ### [学習コース](https://github.com/Siv3D/Reference-JP/wiki/%E5%AD%A6%E7%BF%92%E3%82%B3%E3%83%BC%E3%82%B9)
 * [音楽プレイヤーを作ろう](http://qiita.com/Reputeless/items/112dbac6bafe837ea3c7)
-* [横スクロールゲームを作ろう](https://github.com/Siv3D/Reference-JP/wiki/%E6%A8%AA%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86)
+* [横スクロールゲームを作ろう](https://github.com/Siv3D/Reference-JP/wiki/横スクロールゲームを作ろう)
 
 ### 表現テクニック集
 * [テキスト表示](https://github.com/Siv3D/Reference-JP/wiki/テキスト表示)
@@ -125,5 +126,5 @@
 
 <details>
 <summary>管理用</summary>
- [記事編集ガイドライン](https://github.com/Siv3D/Reference-JP/wiki/%E8%A8%98%E4%BA%8B%E7%B7%A8%E9%9B%86%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3)  
+ [記事編集ガイドライン](https://github.com/Siv3D/Reference-JP/wiki/記事編集ガイドライン)  
 </details>

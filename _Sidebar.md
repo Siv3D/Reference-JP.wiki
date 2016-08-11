@@ -66,6 +66,7 @@
 * [テキスト表示](https://github.com/Siv3D/Reference-JP/wiki/テキスト表示)
 * [イージング](https://github.com/Siv3D/Reference-JP/wiki/イージング)
 * [ポーズと終了](https://github.com/Siv3D/Reference-JP/wiki/ポーズと終了)
+* [音楽再生](https://github.com/Siv3D/Reference-JP/wiki/音楽再生)
 
 ### [サンプル](https://github.com/Siv3D/Reference-JP/wiki/サンプル)
 * [スケッチ](https://github.com/Siv3D/Reference-JP/wiki/スケッチ)

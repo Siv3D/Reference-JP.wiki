@@ -58,6 +58,7 @@
 * [未分類リファレンス](https://github.com/Siv3D/Reference-JP/wiki/未分類リファレンス)
 
 ### [学習コース](https://github.com/Siv3D/Reference-JP/wiki/%E5%AD%A6%E7%BF%92%E3%82%B3%E3%83%BC%E3%82%B9)
+* [アプリランチャーを作ろう](http://qiita.com/Reputeless/items/e53d0fd2672eee27754a)
 * [音楽プレイヤーを作ろう](http://qiita.com/Reputeless/items/112dbac6bafe837ea3c7)
 * [横スクロールゲームを作ろう](https://github.com/Siv3D/Reference-JP/wiki/横スクロールゲームを作ろう)
 

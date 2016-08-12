@@ -54,8 +54,9 @@
 1. [さらに学ぶには](https://github.com/Siv3D/Reference-JP/wiki/%E3%81%95%E3%82%89%E3%81%AB%E5%AD%A6%E3%81%B6%E3%81%AB%E3%81%AF)
 
 ### 逆引きリファレンス
-* [逆引きリファレンス](https://github.com/Siv3D/Reference-JP/wiki/逆引きリファレンス)
-* [未分類リファレンス](https://github.com/Siv3D/Reference-JP/wiki/未分類リファレンス)
+* [索引](https://github.com/Siv3D/Reference-JP/wiki/モジュール一覧)
+* [逆引きリファレンス(準備中)](https://github.com/Siv3D/Reference-JP/wiki/逆引きリファレンス)
+* [未分類リファレンス(準備中)](https://github.com/Siv3D/Reference-JP/wiki/未分類リファレンス)
 
 ### [学習コース](https://github.com/Siv3D/Reference-JP/wiki/%E5%AD%A6%E7%BF%92%E3%82%B3%E3%83%BC%E3%82%B9)
 * [アプリランチャーを作ろう](http://qiita.com/Reputeless/items/e53d0fd2672eee27754a)
@@ -126,9 +127,6 @@
 * [スプラッシュウィンドウ](https://github.com/Siv3D/Reference-JP/wiki/スプラッシュウィンドウ)
 * [ファイルの埋め込み](https://github.com/Siv3D/Reference-JP/wiki/ファイルの埋め込み)
 * [他のアプリとの連係](https://github.com/Siv3D/Reference-JP/wiki/他のアプリとの連係)
-
-### モジュール
-* [モジュール一覧](https://github.com/Siv3D/Reference-JP/wiki/モジュール一覧)
 
 <details>
 <summary>管理用</summary>

@@ -63,6 +63,7 @@
 * [アプリランチャーを作ろう](http://qiita.com/Reputeless/items/e53d0fd2672eee27754a)
 * [音楽プレイヤーを作ろう](http://qiita.com/Reputeless/items/112dbac6bafe837ea3c7)
 * [横スクロールゲームを作ろう](https://github.com/Siv3D/Reference-JP/wiki/横スクロールゲームを作ろう)
+* [ドット絵エディタを作ろう](http://qiita.com/voidProc/items/39139b2281ec4c5908c4)
 
 ### 表現テクニック集
 * [テキスト表示](https://github.com/Siv3D/Reference-JP/wiki/テキスト表示)

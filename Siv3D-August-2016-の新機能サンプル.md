@@ -1,4 +1,69 @@
 
+## 文章読み上げ
+
+```cpp
+# include <Siv3D.hpp>
+
+void Main()
+{
+	while (System::Update())
+	{
+		if (Input::KeyA.clicked)
+		{
+			Say(L"こんにちは。シブスリーティーの文章読み上げ機能です。");
+		}
+		else if (Input::KeyB.clicked)
+		{
+			Say(L"Today's lucky number is ", Random(100));
+		}
+
+		if (Speech::IsSpeaking())
+		{
+			const double t = Time::GetMillisec() * 0.002;
+
+			Circle(Window::Center(), 40)
+				.drawArc(t, 30_deg, 8)
+				.drawArc(t + 120_deg, 30_deg, 8)
+				.drawArc(t + 240_deg, 30_deg, 8);
+		}
+	}
+}
+```
+
+## 3D 描画時のシャドウ
+```cpp
+
+```
+
+## 視錐台
+```cpp
+
+```
+
+## ScalableWindow
+```cpp
+
+```
+
+## 正投影
+```cpp
+
+```
+
+## クリップボードの更新検知
+```cpp
+
+```
+
+## MeshData::Capsule()
+```cpp
+
+```
+
+## IME::SetCompositionWindowPos()
+```cpp
+
+```
 
 ## Box2D と CameraBox2D と ScalableWindiow
 - サイズ可変のウィンドウ
@@ -45,3 +110,6 @@ void Main()
 	}
 }
 ```
+
+
+

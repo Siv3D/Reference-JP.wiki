@@ -168,6 +168,26 @@ void Main()
 
 ## 正投影
 ```cpp
+# include <Siv3D.hpp>
+
+void Main()
+{
+	Graphics3D::SetAmbientLight(ColorF(0.3));
+
+	Camera camera(Vec3(0, 8, 0), Vec3(0, 0, 0), Vec3(0, 1, 0), -20, 20, -15, 15, 0.1, 200.0);
+
+	Graphics3D::SetCamera(camera);
+
+	while (System::Update())
+	{
+		Graphics3D::FreeCamera();
+
+		for (auto p : step({ 21,21 }))
+		{
+			Box(-50 + p.x * 5, 1.5, 50 - p.y * 5, 3).draw(HSV(p.x * 10 + p.y * 3));
+		}
+	}
+}
 
 ```
 

@@ -302,5 +302,127 @@ void Main()
 }
 ```
 
+## サンプルゲーム
+```cpp
+# include <Siv3D.hpp>
+# include <HamFramework.hpp>
 
+void Main()
+{
+	Window::Resize(1280, 720);
+	Window::SetStyle(WindowStyle::Sizeable);
+	Graphics::SetBackground(ColorF(0.3, 0.7, 1));
+	Graphics3D::SetAmbientLight(ColorF(0.3));
+	Graphics3D::SetFog(Fog::SquaredExponential(ColorF(0.3, 0.7, 1), 0.004));
+
+	const PerlinNoise noise;
+	Array<Vec2> points = { Vec2(500, -50), Vec2(-1, -50) };
+	for (auto i : step(500))
+	{
+		points.emplace_back((i * 1) - 1, noise.octaveNoise(i*0.01, 4) * 24);
+	}
+	std::reverse(points.begin(), points.end());
+
+	PhysicsWorld world;
+	const auto geround = world.createLineString(Vec2(0, 0), points, PhysicsMaterial(0.0, 0.1, 0.6), none, PhysicsBodyType::Static);
+	const auto car = world.createRect(Vec2(0, 1), RectF(-1, -0.1, 2, 3.3), PhysicsMaterial(0.04));
+	auto wheel1 = world.createCircle(Vec2(-1, 0.35), 0.4, PhysicsMaterial(1.0, 0.1, 0.9));
+	auto wheel2 = world.createCircle(Vec2(1, 0.4), 0.4, PhysicsMaterial(1.0, 0.1, 0.9));
+
+	PhysicsWheelJoint spring1 = world.createWheelJoint(car, wheel1, wheel1.getPos(), { 0.0,1.0 }, WheelJointState(true, 20.0, 4.0));
+	PhysicsWheelJoint spring2 = world.createWheelJoint(car, wheel2, wheel2.getPos(), { 0.0,1.0 }, WheelJointState(false, 20.0, 4.0));
+
+	const Model model(L"Example/Well/Well.wavefrontobj");
+	const Mesh groundMesh(MeshData::Polygon(Polygon(points), 200.0, { 0.1, 0.1 }, { 0, 0 }));
+	TextureAsset::Register(L"Brick", L"Example/brick.jpg", TextureDesc::For3D);
+	const Texture brick(L"Example/brick.jpg", TextureDesc::For3D);
+	const Texture textureGround(L"Example/Ground.jpg", TextureDesc::For3D);
+	const Texture textureParticle(L"Example/Particle.png", TextureDesc::For3D);
+
+	const auto DrawWheel = [](const Vec2& pos, double angle) {
+		Cylinder(0.4, 1.0, Quaternion::Yaw(angle).pitch(HalfPi)).asMesh().translated(pos.x, pos.y, 0)
+			.draw(TextureAsset(L"Brick")).drawShadow();
+	};
+
+	Array<Particle> smokes;
+	Graphics3D::SetDepthStateForward(DepthState::TestOnly);
+
+	XInput xinput(0);
+	xinput.setRightThumbDeadZone();
+
+	Camera camera;
+	Spherical s(15, 80_deg, -90_deg);
+	double previousVY = 0.0;
+
+	while (System::Update())
+	{
+		if (Abs(wheel1.getVelocity().x) > 0.1)
+		{
+			wheel1.applyForce({ Sign(wheel1.getVelocity().x) * -0.5,0 });
+			wheel2.applyForce({ Sign(wheel2.getVelocity().x) * -0.5,0 });
+		}
+		else if (Abs(wheel1.getVelocity().x) > 0.01)
+		{
+			wheel1.applyForce({ Sign(wheel1.getVelocity().x) * -4,0 });
+			wheel2.applyForce({ Sign(wheel2.getVelocity().x) * -4,0 });
+		}
+
+		if ((Input::KeyZ | xinput.buttonX).pressed)
+		{
+			spring1.setMotor(true, 30.0);
+		}
+		else if ((Input::KeyX | xinput.buttonA).pressed)
+		{
+			spring1.setMotor(true, -30.0);
+		}
+		else
+		{
+			spring1.setMotor(false);
+		}
+
+		s.phi -= xinput.rightThumbX * 0.02;
+		s.theta = Clamp(s.theta - xinput.rightThumbY *0.02, 10_deg, 90_deg);
+
+		world.update();
+
+		const Vec3 carPos(car.getPos(), 0);
+		camera.pos = Lerp(camera.pos, carPos + s, 0.1);
+		camera.lookat = carPos;
+		Graphics3D::SetCamera(camera);
+		Graphics3D::SetShadowLight(ShadowLight(carPos + Vec3(10, 10, -10), carPos));
+
+		const double currentVY = car.getVelocity().y;
+		const double vi = Max(currentVY - previousVY, 0.0) / 1.0;
+		previousVY = currentVY;
+		xinput.setVibration(vi, vi + Abs(spring1.getMotorSpeed() * 0.003) + Abs(0.005 * car.getVelocity().x));
+
+		if (vi > 0.005)
+		{
+			const Vec3 pos(carPos + Vec3(System::FrameCount() % 2 ? -0.5 : 1, -0.7, 0));
+			smokes.push_back(Particle(pos, 1.5, ColorF(0.6)));
+		}
+
+		for (auto& smoke : smokes)
+		{
+			smoke.pos.moveBy(-0.02f, 0.04f, 0.02f, 0.0f);
+			smoke.scaling *= 1.025f;
+			smoke.color.w = Pow(Max((1.5f - smoke.pos.z) / 2.0f, 0.0f), 2.0f);
+		}
+
+		if (!smokes.empty() && smokes.front().pos.z > 1.5)
+		{
+			smokes.erase(smokes.begin());
+		}
+
+		groundMesh.rotated(HalfPi, 0, 0).draw(textureGround);
+		DrawWheel(wheel1.getPos(), wheel1.getAngle());
+		DrawWheel(wheel2.getPos(), wheel2.getAngle());
+
+		model.draw(Mat4x4::Rotate(0, 0, car.getAngle()).translated(carPos))
+			.drawShadow(Mat4x4::Rotate(0, 0, car.getAngle()).translated(carPos));
+
+		Graphics3D::DrawParticlesForward(smokes, textureParticle);
+	}
+}
+```
 

@@ -82,7 +82,46 @@ void Main()
 
 ## 視錐台
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+	const Font font(20);
+
+	Array<Box> boxes;
+
+	for (auto i : step(100))
+	{
+		boxes.emplace_back(RandomVec3({ -30, 30 }, { -30, 30 }, { -30, 30 }), 3.0);
+		boxes[i].rotation.rotateRollPitchYaw(Random(TwoPi), Random(TwoPi), Random(TwoPi));
+	}
+
+	while (System::Update())
+	{
+		Graphics3D::FreeCamera();
+
+		for (auto& box : boxes)
+		{
+			box.rotation.rotateRollPitchYaw(0.01, 0.01, 0.01);
+		}
+
+		int32 count = 0;
+
+		const ViewFrustum vf = Graphics3D::GetCamera().calcViewFrustum();
+
+		for (const auto& box : boxes)
+		{
+			if (vf.intersects(box))
+			{
+				box.draw();
+
+				++count;
+			}
+		}
+
+		font(L"描画された Box: {}/{}"_fmt, count, boxes.size()).draw(10, 10, Palette::Orange);
+	}
+}
 ```
 
 ## ScalableWindow

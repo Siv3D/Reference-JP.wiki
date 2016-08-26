@@ -214,7 +214,27 @@ void Main()
 
 ## MeshData::Capsule()
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+	Graphics::SetBackground(Color(80, 160, 230));
+	Graphics3D::SetAmbientLight(ColorF(0.3));
+
+	const Texture textureGround(L"Example/grass.jpg", TextureDesc::For3D);
+	const Mesh meshGround(MeshData::Plane(30, 30, { 6, 6 }));
+
+	const Mesh mesh(MeshData::Capsule(1, 1.5));
+
+	while (System::Update())
+	{
+		Graphics3D::FreeCamera();
+
+		meshGround.draw(textureGround);
+
+		mesh.translated(0, 2, 0).draw().drawShadow();
+	}
+}
 ```
 
 ## IME::SetCompositionWindowPos()

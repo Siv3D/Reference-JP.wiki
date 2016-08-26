@@ -30,6 +30,9 @@ void Main()
 ```
 
 ## 3D 描画時のシャドウ
+Deferred Rendering 時に、`.drawShadow()` で影を描画できます。
+影をつくる光源の射影情報は `Graphics3D::SetShadowLight()` で設定します。  
+シャドウマップの解像度は `Graphics3D::SetShadowMapResolution()` で 16～8192 の範囲で設定します。デフォルトは 1024 です。
 ```cpp
 # include <Siv3D.hpp>
 
@@ -80,6 +83,8 @@ void Main()
 ```
 
 ## 視錐台
+3D カメラに写っている範囲を表す視錐台を `Camera` 型から取得できます。  
+`.intersects()` や `.contains()` 関数により、`Box` や `Sphere`, `Triangle3D` などの 3D 形状が視錐台と交差しているか、包含されているかを調べられます。  
 ```cpp
 # include <Siv3D.hpp>
 
@@ -178,6 +183,8 @@ void Main()
 ```
 
 ## 正投影
+`Cmaera` のパラメータを変更すると、3D 描画が正投影になります。詳しくは Camera.hpp ヘッダを確認してください。  
+現バージョンでは実験的な機能のため、`Mouse::Ray()` などの座標計算関連の機能とは連動しません。
 ```cpp
 # include <Siv3D.hpp>
 
@@ -251,7 +258,7 @@ void Main()
 ```
 
 ## IME::SetCompositionWindowPos()
-IME の日本語入力ウィンドウの表示位置を変更できます。  
+IME の日本語入力ウィンドウの表示位置を変更します。  
 ```cpp
 # include <Siv3D.hpp>
 
@@ -272,8 +279,7 @@ void Main()
 
 ## Box2D と CameraBox2D と ScalableWindiow
 Box2D による物理演算を簡単に扱う機能です。  
-CameraBox2D は 2D 描画のスケーリングや移動を以下の操作で行います
-- W/A/S/D キーやマウス右ボタン、ホイールでカメラを移動
+CameraBox2D は、W/A/S/D キーやマウス右ボタン、ホイールで 2D カメラの移動やズームを操作できます。
 
 ```cpp
 # include <Siv3D.hpp>

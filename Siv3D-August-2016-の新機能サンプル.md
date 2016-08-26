@@ -125,8 +125,45 @@ void Main()
 ```
 
 ## ScalableWindow
-```cpp
 
+参考比較: https://github.com/Siv3D/Reference-JP/wiki/ドットお絵かき
+```cpp
+# include <Siv3D.hpp>
+# include <HamFramework.hpp>
+
+void Main()
+{
+	ScalableWindow::Setup(640, 480);
+
+	Graphics::SetBackground(Palette::White);
+
+	const int32 dotSize = 40;
+
+	Grid<int32> dots(Window::BaseWidth() / dotSize, Window::BaseHeight() / dotSize);
+
+	while (System::Update())
+	{
+		{
+			const auto transformer = ScalableWindow::CreateTransformer();
+
+			for (auto p : step({ dots.width, dots.height }))
+			{
+				const Rect rect(p * dotSize, dotSize, dotSize);
+
+				if (rect.leftClicked)
+				{
+					++dots[p.y][p.x] %= 4;
+				}
+
+				const Color color(240 - dots[p.y][p.x] * 70);
+
+				rect.stretched(-1).draw(color);
+			}
+		}
+
+		ScalableWindow::DrawBlackBars(HSV(40, 0.2, 0.9));
+	}
+}
 ```
 
 ## 正投影
@@ -136,7 +173,23 @@ void Main()
 
 ## クリップボードの更新検知
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+	while (System::Update())
+	{
+		if (Input::MouseR.clicked)
+		{
+			Clipboard::Clear();
+		}
+
+		if (Clipboard::HasChanged())
+		{
+			Println(L"HasChanged");
+		}
+	}
+}
 ```
 
 ## MeshData::Capsule()

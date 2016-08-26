@@ -32,7 +32,52 @@ void Main()
 
 ## 3D 描画時のシャドウ
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+	Graphics::SetBackground(Color(80, 160, 230));
+	Graphics3D::SetAmbientLight(ColorF(0.3));
+
+	const Texture textureGround(L"Example/grass.jpg", TextureDesc::For3D);
+	const Mesh meshGround(MeshData::Plane(30, 30, { 6, 6 }));
+	const Texture textureBox(L"Example/brick.jpg", TextureDesc::For3D);
+	const Model model(L"Example/Well/Well.wavefrontobj");
+
+	ShadowLight shadowLight;
+	shadowLight.lookat.set(0, 0, 0);
+
+	while (System::Update())
+	{
+		Graphics3D::FreeCamera();
+
+		const double y = 30 + Sin(Time::GetMillisec() * 0.001) * 10;
+		const double angle = Time::GetMillisec() * 0.0005;	
+		const Vec3 lightPos = Cylindrical(25, angle, y);
+
+		shadowLight.position.set(lightPos);
+		Graphics3D::SetShadowLight(shadowLight);
+		Graphics3D::SetLight(0, Light::Directional(lightPos.normalized()));
+
+		meshGround.draw(textureGround);
+
+		Sphere(0, 5, 0, 2).draw().drawShadow();
+
+		model.draw(Mat4x4::Translate(5, 0, 0)).drawShadow(Mat4x4::Translate(5, 0, 0));
+
+		for (auto i : step(6))
+		{
+			const Vec3 pos = Vec3(0, 0, 6) + Cylindrical(4, Radians(i*60), 0);
+
+			Cylinder(pos, pos + Vec3(0, 4, 0), 0.2).draw(HSV(i*60, 0.6, 1.0)).drawShadow();
+		}
+
+		for (auto i : step(6))
+		{
+			Box(-5 + i * 2, 0.5, -5, 1).draw(textureBox).drawShadow();
+		}
+	}
+}
 ```
 
 ## 視錐台

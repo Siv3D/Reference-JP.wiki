@@ -199,7 +199,21 @@ void Main()
 
 ## IME::SetCompositionWindowPos()
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+	Graphics::SetBackground(Color(160, 200, 100));
+
+	GUI gui(GUIStyle::Default);
+	gui.setTitle(L"タイトル");
+	gui.add(L"text", GUITextField::Create(6));
+
+	while (System::Update())
+	{
+		IME::SetCompositionWindowPos(gui.getPos());
+	}
+}
 ```
 
 ## Box2D と CameraBox2D と ScalableWindiow

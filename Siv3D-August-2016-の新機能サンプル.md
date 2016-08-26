@@ -135,7 +135,36 @@ void Main()
 `Transformer2D` オブジェクトのスコープが有効な間、設定した座標変換が、それまでの座標変換に乗算する形で適用されます。
 第 3 引数に true を設定すると、マウスカーソルにも座標変換が適用されます。   
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+	const Font font(30);
+	
+	const Circle circle(200, 200, 100);
+	
+	const Rect rect(300, 300, 100);
+
+	Stopwatch stopwatch(true);
+
+	while (System::Update())
+	{
+		const double scale = Max(1.0 - stopwatch.ms() * 0.0001, 0.1);
+		const double angle = stopwatch.ms() * 0.001;
+
+		{
+			const Transformer2D transformer(Mat3x2::Scale(scale, Window::Center()).rotate(angle, Window::Center()), true);
+
+			circle.draw(circle.mouseOver ? Palette::Red : Palette::Yellow);
+
+			rect.draw(rect.mouseOver ? Palette::Red : Palette::Yellow);
+
+			font(L"Siv3D").draw(400, 200);
+		}
+
+		Rect(20, 20, 50).draw();
+	}
+}
 ```
 
 ## ScalableWindow

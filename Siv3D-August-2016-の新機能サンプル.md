@@ -1,6 +1,5 @@
 
 ## 文章読み上げ
-
 ```cpp
 # include <Siv3D.hpp>
 
@@ -124,7 +123,19 @@ void Main()
 }
 ```
 
+## Transformer2D
+2D 描画やマウスカーソルに対するスケーリングや移動などの座標変換を Push / Pop するクラスです。  
+`Transformer2D` オブジェクトのスコープが有効な間、設定した座標変換が、それまでの座標変換に乗算する形で適用されます。
+第 3 引数に true を設定すると、マウスカーソルにも座標変換が適用されます。   
+```cpp
+
+```
+
 ## ScalableWindow
+マウス座標と 2D 描画の座標をウィンドウに合わせてスケーリングします。  
+`ScalableWindow::Setup()` で基準の解像度を設定し、基準の解像度を想定してプログラムを書けば対応できます。  
+`Window::Width()`, `Window::Height()`, `Window::Size()`, `Window::Center()` 等は、ウィンドウサイズ変更の影響を受けてしまうため、代わりに `Window::BaseWidth()`, `Window::BaseHeight()`, `Window::BaseSize()`, `Window::BaseCenter()` を使います。  
+縮小時に `Vec2` 型でマウスカーソルの座標を得たい場合には `Mouse::PosF()` を使います。  
 
 参考比較: https://github.com/Siv3D/Reference-JP/wiki/ドットお絵かき
 ```cpp
@@ -192,6 +203,7 @@ void Main()
 ```
 
 ## クリップボードの更新検知
+最後に `Clipboard::HasChanged()` が呼ばれたあとに、クリップボードの中身が変更されたり消去されたりしたときに、`true` を返してそれを通知します。
 ```cpp
 # include <Siv3D.hpp>
 
@@ -213,6 +225,7 @@ void Main()
 ```
 
 ## MeshData::Capsule()
+MeshData で作成できる 3D 形状に、カプセル形状が追加されました。
 ```cpp
 # include <Siv3D.hpp>
 
@@ -238,6 +251,7 @@ void Main()
 ```
 
 ## IME::SetCompositionWindowPos()
+IME の日本語入力ウィンドウの表示位置を変更できます。  
 ```cpp
 # include <Siv3D.hpp>
 
@@ -257,7 +271,8 @@ void Main()
 ```
 
 ## Box2D と CameraBox2D と ScalableWindiow
-- サイズ可変のウィンドウ
+Box2D による物理演算を簡単に扱う機能です。  
+CameraBox2D は 2D 描画のスケーリングや移動を以下の操作で行います
 - W/A/S/D キーやマウス右ボタン、ホイールでカメラを移動
 
 ```cpp
@@ -303,6 +318,8 @@ void Main()
 ```
 
 ## サンプルゲーム
+Box2D 機能を使ったサンプル 3D ゲームです。  
+XInput 対応コントローラでも操作できます。
 ```cpp
 # include <Siv3D.hpp>
 # include <HamFramework.hpp>

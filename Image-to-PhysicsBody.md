@@ -13,7 +13,7 @@ void Main()
 	Image image(640, 480, Color(0, 0));
 	DynamicTexture texture(image);
 
-	while (System::Update())a
+	while (System::Update())
 	{
 		if (Input::MouseL.pressed)
 		{
@@ -27,7 +27,8 @@ void Main()
 		{
 			Polygon polygon = Imaging::FindExternalContour(image.flipped(), true).simplified(5);
 
-			if (!polygon.isEmpty)
+			// 非常に小さい Polygon があるとエラーになるのではじく
+			if (!polygon.isEmpty && polygon.area() > 5.0)
 			{
 				bodies.push_back(world.createPolygon(Vec2(0, 25), polygon.moveBy(-320, -240).scale(0.015)));
 			}

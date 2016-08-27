@@ -317,6 +317,7 @@ void Main()
 ## Box2D と CameraBox2D と ScalableWindiow
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/Others/August2016-6.png?raw=true" width="640" height="480">  
 Box2D による物理演算を簡単に扱う機能です。  
+左クリックで長方形を出現させます。  
 CameraBox2D は、W/A/S/D キーやマウス右ボタン、ホイールで 2D カメラの移動やズームを操作できます。
 
 ```cpp
@@ -326,7 +327,7 @@ CameraBox2D は、W/A/S/D キーやマウス右ボタン、ホイールで 2D �
 void Main()
 {
 	ScalableWindow::Setup();
-	CameraBox2D camera(Vec2(0,0), 17.0);
+	CameraBox2D camera(Vec2(0, 0), 17.0);
 
 	PhysicsWorld world;
 
@@ -348,6 +349,11 @@ void Main()
 		{
 			const auto t1 = camera.createTransformer();
 			const auto t2 = ScalableWindow::CreateTransformer();
+
+			if (Input::MouseL.clicked)
+			{
+				bodies.push_back(world.createRect(Mouse::PosF(), Vec2(1, 2)));
+			}
 
 			ground.draw();
 

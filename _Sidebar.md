@@ -125,7 +125,7 @@
 * [Kinect v1](https://github.com/Siv3D/Reference-JP/wiki/Kinect v1)
 * [Kinect v2](https://github.com/Siv3D/Reference-JP/wiki/Kinect v2)
 * [音声合成](https://github.com/Siv3D/Reference-JP/wiki/音声合成)
-* [Image to PhysicsBody](https://github.com/Siv3D/Reference-JP/wiki/Image-to-PhysicsBody)
+* [Image to PhysicsBody](https://github.com/Siv3D/Reference-JP/wiki/Image-to-PhysicsBody) :sparkles:
 
 ### 開発のヒント
 * [色の表現](https://github.com/Siv3D/Reference-JP/wiki/色の表現)

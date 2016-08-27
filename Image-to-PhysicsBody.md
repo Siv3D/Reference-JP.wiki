@@ -13,7 +13,7 @@ void Main()
 	Image image(640, 480, Color(0, 0));
 	DynamicTexture texture(image);
 
-	while (System::Update())
+	while (System::Update())a
 	{
 		if (Input::MouseL.pressed)
 		{
@@ -30,11 +30,11 @@ void Main()
 			if (!polygon.isEmpty)
 			{
 				bodies.push_back(world.createPolygon(Vec2(0, 25), polygon.moveBy(-320, -240).scale(0.015)));
-
-				image.fill(Color(0, 0));
-
-				texture.fill(image);
 			}
+
+			image.fill(Color(0, 0));
+
+			texture.fill(image);
 		}
 
 		world.update();

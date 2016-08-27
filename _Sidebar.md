@@ -1,6 +1,6 @@
 ### Siv3D について
 * [Home](https://github.com/Siv3D/Reference-JP/wiki)
-* [主な機能](https://github.com/Siv3D/Reference-JP/wiki/主な機能)
+* [主な機能](https://github.com/Siv3D/Reference-JP/wiki/主な機能) :sparkles:
 * [動作環境](https://github.com/Siv3D/Reference-JP/wiki/動作環境)
 * [ライセンス](https://github.com/Siv3D/Reference-JP/wiki/ライセンス)
 * [ダウンロードとインストール](https://github.com/Siv3D/Reference-JP/wiki/ダウンロードとインストール(Siv3D-March-2016))
@@ -11,7 +11,7 @@
 * [ロゴ](https://github.com/Siv3D/Reference-JP/wiki/ロゴ)
 * [マスコットキャラクター](https://github.com/Siv3D/Reference-JP/wiki/マスコットキャラクター)
 * [更新履歴](https://github.com/Siv3D/Reference-JP/wiki/更新履歴)
-* [最新版の新機能サンプル](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-August-2016-の新機能サンプル):sparkles:
+* [最新版の新機能サンプル](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-August-2016-の新機能サンプル) :sparkles:
 * [数字で見る Siv3D](https://github.com/Siv3D/Reference-JP/wiki/数字で見る-Siv3D)
 * [リファレンスの修正・寄稿](https://github.com/Siv3D/Reference-JP/wiki/リファレンスの修正・寄稿)
 

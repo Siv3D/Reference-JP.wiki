@@ -118,7 +118,7 @@ void Main()
 			ballSpeed.x *= -1;
 		}
 
-		if (ballSpeed.y > 0 && wall.intersects(ball))
+		if (ballSpeed.y > 0 && bar.intersects(ball))
 		{
 			ballSpeed = Vec2((ball.x - bar.center.x) / 8, -ballSpeed.y).setLength(speed);
 		}

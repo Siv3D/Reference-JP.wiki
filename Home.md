@@ -76,7 +76,7 @@ void Main()
 {
 	const Size blockSize(40, 20);
 	const double speed = 8.0;
-	Rect wall(60, 10);
+	Rect bar(60, 10);
 	Circle ball(320, 400, 8);
 	Vec2 ballSpeed(0, -speed);
 
@@ -89,7 +89,7 @@ void Main()
 	while (System::Update())
 	{
 		ball.moveBy(ballSpeed);
-		wall.setCenter(Mouse::Pos().x, 420);
+		bar.setCenter(Mouse::Pos().x, 420);
 
 		for (auto it = blocks.begin(); it != blocks.end(); ++it)
 		{
@@ -120,11 +120,11 @@ void Main()
 
 		if (ballSpeed.y > 0 && wall.intersects(ball))
 		{
-			ballSpeed = Vec2((ball.x - wall.center.x) / 8, -ballSpeed.y).setLength(speed);
+			ballSpeed = Vec2((ball.x - bar.center.x) / 8, -ballSpeed.y).setLength(speed);
 		}
 
 		ball.draw();
-		wall.draw();
+		bar.draw();
 	}
 }
 ```

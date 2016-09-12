@@ -66,6 +66,8 @@
 * [横スクロールゲームを作ろう](https://github.com/Siv3D/Reference-JP/wiki/横スクロールゲームを作ろう)
 * [ドット絵エディタを作ろう](http://qiita.com/voidProc/items/39139b2281ec4c5908c4)
 * [シーン遷移をサポートする SceneManager の使い方](http://qiita.com/hamukun8686/items/4620d630b538c78a6e02)
+* [Siv3D ミニサンプル集](https://github.com/voidproc/siv3d_examples)
+* [タスクシステムを使う](http://qiita.com/Rinifisu/items/945b1a6972760a55c2fe)
 
 ### 表現テクニック集
 * [テキスト表示](https://github.com/Siv3D/Reference-JP/wiki/テキスト表示)

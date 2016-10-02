@@ -3,15 +3,15 @@
 * [主な機能](https://github.com/Siv3D/Reference-JP/wiki/主な機能)
 * [動作環境](https://github.com/Siv3D/Reference-JP/wiki/動作環境)
 * [ライセンス](https://github.com/Siv3D/Reference-JP/wiki/ライセンス)
-* [ダウンロードとインストール](https://github.com/Siv3D/Reference-JP/wiki/ダウンロードとインストール) :sparkles:
+* [ダウンロードとインストール](https://github.com/Siv3D/Reference-JP/wiki/ダウンロードとインストール)
 * [よくある質問](https://github.com/Siv3D/Reference-JP/wiki/よくある質問)
-* [ギャラリー](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー)
+* [ギャラリー](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー) :sparkles:
 * [Siv3D Game Jam](http://siv3d-gamejam.hatenablog.com/entry/start)
 * [イベント](https://github.com/Siv3D/Reference-JP/wiki/イベント)
 * [ロゴ](https://github.com/Siv3D/Reference-JP/wiki/ロゴ)
 * [マスコットキャラクター](https://github.com/Siv3D/Reference-JP/wiki/マスコットキャラクター)
 * [更新履歴](https://github.com/Siv3D/Reference-JP/wiki/更新履歴) :sparkles:
-* [最新版の新機能サンプル](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-August-2016-の新機能サンプル) :sparkles:
+* [最新版の新機能サンプル](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-August-2016-の新機能サンプル)
 * [数字で見る Siv3D](https://github.com/Siv3D/Reference-JP/wiki/数字で見る-Siv3D)
 * [リファレンスの修正・寄稿](https://github.com/Siv3D/Reference-JP/wiki/リファレンスの修正・寄稿)
 
@@ -127,7 +127,7 @@
 * [Kinect v1](https://github.com/Siv3D/Reference-JP/wiki/Kinect v1)
 * [Kinect v2](https://github.com/Siv3D/Reference-JP/wiki/Kinect v2)
 * [音声合成](https://github.com/Siv3D/Reference-JP/wiki/音声合成)
-* [Image to PhysicsBody](https://github.com/Siv3D/Reference-JP/wiki/Image-to-PhysicsBody) :sparkles:
+* [Image to PhysicsBody](https://github.com/Siv3D/Reference-JP/wiki/Image-to-PhysicsBody)
 
 ### 開発のヒント
 * [色の表現](https://github.com/Siv3D/Reference-JP/wiki/色の表現)

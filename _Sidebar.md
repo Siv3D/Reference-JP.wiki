@@ -74,6 +74,7 @@
 * [イージング](https://github.com/Siv3D/Reference-JP/wiki/イージング)
 * [ポーズと終了](https://github.com/Siv3D/Reference-JP/wiki/ポーズと終了)
 * [音楽再生](https://github.com/Siv3D/Reference-JP/wiki/音楽再生)
+* [エフェクト](https://github.com/Siv3D/Reference-JP/wiki/エフェクト)
 
 ### [サンプル](https://github.com/Siv3D/Reference-JP/wiki/サンプル)
 * [スケッチ](https://github.com/Siv3D/Reference-JP/wiki/スケッチ)

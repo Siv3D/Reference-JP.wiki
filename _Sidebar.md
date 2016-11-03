@@ -135,7 +135,7 @@
 * [スプラッシュウィンドウ](https://github.com/Siv3D/Reference-JP/wiki/スプラッシュウィンドウ)
 * [ファイルの埋め込み](https://github.com/Siv3D/Reference-JP/wiki/ファイルの埋め込み)
 * [他のアプリとの連係](https://github.com/Siv3D/Reference-JP/wiki/他のアプリとの連係)
-* [プリコンパイル済みヘッダーの作成](http://qiita.com/voidProc/items/3b2099c6869c8a7bdc42)
+* [プリコンパイル済みヘッダー](http://qiita.com/voidProc/items/3b2099c6869c8a7bdc42)
 
 <details>
 <summary>管理用</summary>

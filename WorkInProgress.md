@@ -5,6 +5,8 @@
  - AC 電源の接続状況や、バッテリー残量の取得機能を追加 (Thanks @voidproc)
 - バグ修正
  - Graphics3D::ResetScene() でシャドウの設定がリセットされなかったバグを修正
+- 仕様変更
+ - Vec2, Vec3, Vec4::setLength() の改善
 
 実装計画  
 * カスタムレンダリングパス (Thanks @oigami013)
@@ -16,7 +18,6 @@
 * 音声認識
 * CheckBox, RadioButton, ToggleSwitch のテキスト色を変更可能に (Thanks 診断人)
 * 文字のグリフ取得（文字を MultiPolygon として取得）
-* Vec2, Vec3, Vec4::setLength() の改善
 * 暗号化対応ファイルアーカイブ
 * Myo 対応
 

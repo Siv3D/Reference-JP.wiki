@@ -3,14 +3,19 @@
 
 - 新機能
  - AC 電源の接続状況や、バッテリー残量の取得機能を追加 (Thanks @voidproc)
+- バグ修正
+ - Graphics3D::ResetScene() で ShadowLight がリセットされなかったバグを修正
 
 実装計画  
 * カスタムレンダリングパス
-* TextureRegion::region(), TexturedQuad::region() 
+* TextureRegion::region(), TexturedQuad::region() (Thanks @Rinifisu)
 * Box2D Joint 全種類対応
 * 音声認識
+* CheckBox, RadioButton, ToggleSwitch のテキスト色を変更可能に (Thanks 診断人)
 * 文字のグリフ取得（文字を MultiPolygon として取得）
 * Vec2, Vec3, Vec4::setLength() の改善
+* 暗号化対応ファイルアーカイブ
+* Myo 対応
 
 ## OpenSiv3D 0.0.5
 2016 年 11-12 月リリース予定

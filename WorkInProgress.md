@@ -4,10 +4,11 @@
 - 新機能
  - AC 電源の接続状況や、バッテリー残量の取得機能を追加 (Thanks @voidproc)
 - バグ修正
- - Graphics3D::ResetScene() で ShadowLight がリセットされなかったバグを修正
+ - Graphics3D::ResetScene() でシャドウの設定がリセットされなかったバグを修正
 
 実装計画  
 * カスタムレンダリングパス
+* drawShadow() のシェーダサポート
 * TextureRegion::region(), TexturedQuad::region() (Thanks @Rinifisu)
 * Box2D Joint 全種類対応
 * 音声認識

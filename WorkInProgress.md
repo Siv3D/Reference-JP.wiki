@@ -11,6 +11,7 @@
 * drawShadow() のシェーダサポート (Thanks @oigami013)
 * TextureRegion::region(), TexturedQuad::region() (Thanks @Rinifisu)
 * Box2D Joint 全種類対応 (Thanks @hamukun8686, @agehama_)
+* Box2D 衝突検知 (Thanks @hamukun8686, @agehama_)
 * 共役 Quaternion (Thanks @hamukun8686)
 * 音声認識
 * CheckBox, RadioButton, ToggleSwitch のテキスト色を変更可能に (Thanks 診断人)

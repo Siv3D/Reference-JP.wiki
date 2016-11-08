@@ -20,6 +20,7 @@
 * 文字のグリフ取得（文字を MultiPolygon として取得）
 * 暗号化対応ファイルアーカイブ
 * Myo 対応
+* TaskSystem 更新 (Thanks @Rinifisu)
 
 ## OpenSiv3D 0.0.5
 2016 年 11-12 月リリース予定  

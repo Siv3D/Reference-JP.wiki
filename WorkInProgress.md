@@ -26,7 +26,8 @@
 2016 年 11-12 月リリース予定  
 https://github.com/Siv3D/OpenSiv3D
 
-## ToDo
+## TODO
+- Visual Studio 2017 対応
 - UDP 通信
 - スクリプト対応
 - グラフ描画機能

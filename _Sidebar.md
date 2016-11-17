@@ -8,7 +8,6 @@
 * [ギャラリー](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー) :sparkles:
 * [Siv3D Game Jam](http://siv3d-gamejam.hatenablog.com/entry/start)
 * [イベント](https://github.com/Siv3D/Reference-JP/wiki/イベント)
-* [ロゴ](https://github.com/Siv3D/Reference-JP/wiki/ロゴ)
 * [マスコットキャラクター](https://github.com/Siv3D/Reference-JP/wiki/マスコットキャラクター)
 * [更新履歴](https://github.com/Siv3D/Reference-JP/wiki/更新履歴) :sparkles:
 * [次期バージョン](https://github.com/Siv3D/Reference-JP/wiki/WorkInProgress)

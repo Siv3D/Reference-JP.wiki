@@ -80,6 +80,7 @@
 ### 入出力デバイス
 * [Tobii EyeX](https://github.com/Siv3D/Reference-JP/wiki/Tobii-EyeX)
 * [ペンタブレット](https://github.com/Siv3D/Reference-JP/wiki/ペンタブレット)
+* [マルチタッチ](https://github.com/Siv3D/Reference-JP/wiki/マルチタッチ)
 * [Xbox 360コントローラー](https://github.com/Siv3D/Reference-JP/wiki/Xbox 360コントローラー)
 * [ゲームパッド](https://github.com/Siv3D/Reference-JP/wiki/ゲームパッド)
 * [Leap Motion](https://github.com/Siv3D/Reference-JP/wiki/Leap Motion)

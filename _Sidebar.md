@@ -77,6 +77,14 @@
 * [音楽再生](https://github.com/Siv3D/Reference-JP/wiki/音楽再生)
 * [エフェクト](https://github.com/Siv3D/Reference-JP/wiki/エフェクト)
 
+### 入出力デバイス
+* [Tobii EyeX](https://github.com/Siv3D/Reference-JP/wiki/Tobii-EyeX)
+* ペンタブレット
+* [Xbox 360コントローラー](https://github.com/Siv3D/Reference-JP/wiki/Xbox 360コントローラー)
+* [Leap Motion](https://github.com/Siv3D/Reference-JP/wiki/Leap Motion)
+* [Kinect v1](https://github.com/Siv3D/Reference-JP/wiki/Kinect v1)
+* [Kinect v2](https://github.com/Siv3D/Reference-JP/wiki/Kinect v2)
+
 ### [サンプル](https://github.com/Siv3D/Reference-JP/wiki/サンプル)
 * [スケッチ](https://github.com/Siv3D/Reference-JP/wiki/スケッチ)
 * [画像ビューアー](https://github.com/Siv3D/Reference-JP/wiki/画像ビューアー)
@@ -94,7 +102,6 @@
 * [シーン管理](https://github.com/Siv3D/Reference-JP/wiki/シーン管理)
 * [地球](https://github.com/Siv3D/Reference-JP/wiki/地球)
 * [3Dシーン](https://github.com/Siv3D/Reference-JP/wiki/3Dシーン)
-* [Leap Motion](https://github.com/Siv3D/Reference-JP/wiki/Leap Motion)
 * [3D交差判定](https://github.com/Siv3D/Reference-JP/wiki/3D交差判定)
 * [Wooden Mirror](https://github.com/Siv3D/Reference-JP/wiki/Wooden Mirror)
 * [シューティングゲーム](https://github.com/Siv3D/Reference-JP/wiki/シューティングゲーム)
@@ -125,9 +132,6 @@
 * [電卓](https://github.com/Siv3D/Reference-JP/wiki/電卓)
 * [手書き文字認識](https://github.com/Siv3D/Reference-JP/wiki/手書き文字認識)
 * [顔検出](https://github.com/Siv3D/Reference-JP/wiki/顔検出)
-* [Xbox 360コントローラー](https://github.com/Siv3D/Reference-JP/wiki/Xbox 360コントローラー)
-* [Kinect v1](https://github.com/Siv3D/Reference-JP/wiki/Kinect v1)
-* [Kinect v2](https://github.com/Siv3D/Reference-JP/wiki/Kinect v2)
 * [音声合成](https://github.com/Siv3D/Reference-JP/wiki/音声合成)
 * [Image to PhysicsBody](https://github.com/Siv3D/Reference-JP/wiki/Image-to-PhysicsBody)
 

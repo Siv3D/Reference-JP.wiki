@@ -25,3 +25,45 @@
 ## OpenSiv3D 0.0.5
 2016 年 11-12 月リリース予定  
 https://github.com/Siv3D/OpenSiv3D
+
+## ToDo
+- UDP 通信
+- スクリプト対応
+- グラフ描画機能
+- アセット登録を JSON に記述する機能
+- 3D 描画時のレンダーターゲット変更
+- 高度な地形レンダリング
+- Deferred Rendering 時のビューポートの設定 (Thanks 夢旅人)
+- 矢印描画の改善 (Thanks @Pctg_x8)
+- GUITextField, GUITextArea の改善
+- XInput コントローラの振動パターン作成
+- 3D サウンドの改善（ディレイの追加）
+- SSAO
+- リバーブエフェクト
+- LPF/HPF
+- InfinitePlane 型
+- Emitter
+- 3D の矢印描画
+- Bullet と連携しやすくする機能
+- 不定形ウィンドウ (Thanks @Pctg_x8)
+- ウィンドウモードでのカーソルクリッピング (Thanks @hamukun8686)
+- FBX モデルファイル対応
+- 対応する 3D モデルファイルフォーマットを増やす
+- 光源の種類にスポットライトを追加
+- GUI の Widget 追加 VerticalSlider
+- SVG 読み込み
+- MIDI 書き出し
+- 描画するウィンドウを指定する機能
+- Ellipse のあたり判定
+- MMD ファイルの対応
+- PMX ファイルの読み込み
+- Vec2::write()
+- 改行時を含むテキスト描画時の戻り値を改善 (Thanks @Sigureya)
+- フォント描画に色などを指定するタグを適用 (Thanks @Sigureya)
+- 図形からある点までの最短距離の計算
+- OpenCV と連携しやすくする機能
+- OpenAL 対応
+- Web 版
+
+
+

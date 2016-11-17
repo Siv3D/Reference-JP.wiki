@@ -81,6 +81,7 @@
 * [Tobii EyeX](https://github.com/Siv3D/Reference-JP/wiki/Tobii-EyeX)
 * [ペンタブレット](https://github.com/Siv3D/Reference-JP/wiki/ペンタブレット)
 * [Xbox 360コントローラー](https://github.com/Siv3D/Reference-JP/wiki/Xbox 360コントローラー)
+* [ゲームパッド](https://github.com/Siv3D/Reference-JP/wiki/ゲームパッド)
 * [Leap Motion](https://github.com/Siv3D/Reference-JP/wiki/Leap Motion)
 * [Kinect v1](https://github.com/Siv3D/Reference-JP/wiki/Kinect v1)
 * [Kinect v2](https://github.com/Siv3D/Reference-JP/wiki/Kinect v2)

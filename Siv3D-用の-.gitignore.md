@@ -1,0 +1,1 @@
+https://github.com/Siv3D/gitignore/blob/master/Siv3D.gitignore

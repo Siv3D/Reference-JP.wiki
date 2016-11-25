@@ -140,6 +140,7 @@
 * [スプラッシュウィンドウ](https://github.com/Siv3D/Reference-JP/wiki/スプラッシュウィンドウ)
 * [ファイルの埋め込み](https://github.com/Siv3D/Reference-JP/wiki/ファイルの埋め込み)
 * [他のアプリとの連係](https://github.com/Siv3D/Reference-JP/wiki/他のアプリとの連係)
+* [Siv3D 用の .gitignore](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-用の-.gitignore)
 
 <details>
 <summary>管理用</summary>

@@ -1,6 +1,6 @@
 ### Siv3D について
 * [Home](https://github.com/Siv3D/Reference-JP/wiki)
-* [**ダウンロードとインストール**](https://github.com/Siv3D/Reference-JP/wiki/ダウンロードとインストール)
+* [ダウンロードとインストール](https://github.com/Siv3D/Reference-JP/wiki/ダウンロードとインストール)
 * [主な機能](https://github.com/Siv3D/Reference-JP/wiki/主な機能)
 * [動作環境](https://github.com/Siv3D/Reference-JP/wiki/動作環境)
 * [ライセンス](https://github.com/Siv3D/Reference-JP/wiki/ライセンス)

@@ -74,7 +74,8 @@
 * [ポーズと終了](https://github.com/Siv3D/Reference-JP/wiki/ポーズと終了)
 * [音楽再生](https://github.com/Siv3D/Reference-JP/wiki/音楽再生)
 * [エフェクト](https://github.com/Siv3D/Reference-JP/wiki/エフェクト)
-* [マウスで円をつかんで動かす](https://github.com/Siv3D/Reference-JP/wiki/マウスで円をつかんで動かす)
+* [マウスで円をつかんで動かす](https://github.com/Siv3D/Reference-JP/wiki/マウスで円をつかんで動かす) :sparkles: 
+* [名前入力画面](https://github.com/Siv3D/Reference-JP/wiki/名前入力画面) :sparkles: 
 
 ### 入出力デバイス
 * [Tobii EyeX](https://github.com/Siv3D/Reference-JP/wiki/Tobii-EyeX)

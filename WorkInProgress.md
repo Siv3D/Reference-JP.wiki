@@ -8,6 +8,7 @@
  - ScalableWindow に ContentScale オプションを追加 (Thanks @hamukun8686)
  - Texture, TextureRegion に region() / regionAt() を追加 (Thanks @Rinifisu)
  - CheckBox, RadioButton のテキスト色を変更可能に (Thanks 診断人)
+ - 共役 Quaternion を求める Quaternion::operator - を追加 (Thanks @hamukun8686)
 - バグ修正
  - Graphics3D::ResetScene() でシャドウの設定がリセットされなかったバグを修正
  - WindoState::windowSizing が常に false になっていたバグを修正
@@ -20,7 +21,6 @@
 * drawShadow() のシェーダサポート (Thanks @oigami013)
 * Box2D Joint 全種類対応 (Thanks @hamukun8686, @agehama_)
 * Box2D 衝突検知 (Thanks @hamukun8686, @agehama_)
-* 共役 Quaternion (Thanks @hamukun8686)
 * 音声認識
 * 文字のグリフ取得（文字を MultiPolygon として取得）
 * 暗号化対応ファイルアーカイブ

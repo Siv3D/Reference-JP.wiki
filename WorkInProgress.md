@@ -2,6 +2,7 @@
 2017 年 1 月リリース予定  
 
 - 新機能
+ - **Myo 対応**
  - AC 電源の接続状況や、バッテリー残量の取得機能を追加 (Thanks @voidproc)
  - クライアント画面外での左クリックを検出する Input::LeftClicked(), Input::LeftPressed() を追加 
  - Camera2D::setTargetPos(), Camera2D::setTargetScale() を追加 (Thanks @hamukun8686)
@@ -24,7 +25,6 @@
 * 音声認識
 * 文字のグリフ取得（文字を MultiPolygon として取得）
 * 暗号化対応ファイルアーカイブ
-* Myo 対応
 * TaskSystem 更新 (Thanks @Rinifisu)
 
 ## OpenSiv3D 0.0.6

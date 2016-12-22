@@ -6,16 +6,17 @@
  - クライアント画面外での左クリックを検出する Input::LeftClicked(), Input::LeftPressed() を追加 
  - Camera2D::setTargetPos(), Camera2D::setTargetScale() を追加 (Thanks @hamukun8686)
  - ScalableWindow に ContentScale オプションを追加 (Thanks @hamukun8686)
+ - Texture, TextureRegion に region() / regionAt() を追加 (Thanks @Rinifisu)
 - バグ修正
  - Graphics3D::ResetScene() でシャドウの設定がリセットされなかったバグを修正
  - WindoState::windowSizing が常に false になっていたバグを修正
 - 仕様変更
  - Vec2, Vec3, Vec4::setLength() の改善
+ - Font::regionCenter() と同機能の Font::regionAt() を追加
 
 実装計画  
 * カスタムレンダリングパス (Thanks @oigami013)
 * drawShadow() のシェーダサポート (Thanks @oigami013)
-* TextureRegion::region(), TexturedQuad::region() (Thanks @Rinifisu)
 * Box2D Joint 全種類対応 (Thanks @hamukun8686, @agehama_)
 * Box2D 衝突検知 (Thanks @hamukun8686, @agehama_)
 * 共役 Quaternion (Thanks @hamukun8686)

@@ -3,6 +3,7 @@
 
 - 新機能
  - AC 電源の接続状況や、バッテリー残量の取得機能を追加 (Thanks @voidproc)
+ - クライアント画面外での左クリックを検出する Input::LeftClicked(), Input::LeftPressed() を追加 
 - バグ修正
  - Graphics3D::ResetScene() でシャドウの設定がリセットされなかったバグを修正
  - WindoState::windowSizing が常に false になっていたバグを修正

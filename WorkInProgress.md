@@ -7,6 +7,7 @@
  - Camera2D::setTargetPos(), Camera2D::setTargetScale() を追加 (Thanks @hamukun8686)
  - ScalableWindow に ContentScale オプションを追加 (Thanks @hamukun8686)
  - Texture, TextureRegion に region() / regionAt() を追加 (Thanks @Rinifisu)
+ - CheckBox, RadioButton のテキスト色を変更可能に (Thanks 診断人)
 - バグ修正
  - Graphics3D::ResetScene() でシャドウの設定がリセットされなかったバグを修正
  - WindoState::windowSizing が常に false になっていたバグを修正
@@ -21,7 +22,6 @@
 * Box2D 衝突検知 (Thanks @hamukun8686, @agehama_)
 * 共役 Quaternion (Thanks @hamukun8686)
 * 音声認識
-* CheckBox, RadioButton, ToggleSwitch のテキスト色を変更可能に (Thanks 診断人)
 * 文字のグリフ取得（文字を MultiPolygon として取得）
 * 暗号化対応ファイルアーカイブ
 * Myo 対応

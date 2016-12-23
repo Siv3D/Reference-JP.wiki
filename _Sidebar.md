@@ -139,6 +139,7 @@
 * [Image to PhysicsBody](https://github.com/Siv3D/Reference-JP/wiki/Image-to-PhysicsBody)
 
 ### 開発のヒント
+* [文字コード変換](https://github.com/Siv3D/Reference-JP/wiki/文字コード変換)
 * [色の表現](https://github.com/Siv3D/Reference-JP/wiki/色の表現)
 * [スプラッシュウィンドウ](https://github.com/Siv3D/Reference-JP/wiki/スプラッシュウィンドウ)
 * [ファイルの埋め込み](https://github.com/Siv3D/Reference-JP/wiki/ファイルの埋め込み)

@@ -13,6 +13,7 @@
 - バグ修正
  - Graphics3D::ResetScene() でシャドウの設定がリセットされなかったバグを修正
  - WindoState::windowSizing が常に false になっていたバグを修正
+ - MemoryWriter の assert の不具合を修正 (Thanks @agehama_)
 - 仕様変更
  - Vec2, Vec3, Vec4::setLength() の改善
  - Font::regionCenter() と同機能の Font::regionAt() を追加

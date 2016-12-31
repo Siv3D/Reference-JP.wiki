@@ -35,6 +35,7 @@ https://github.com/Siv3D/OpenSiv3D
 ## TODO
 - Visual Studio 2017 対応
 - UDP 通信
+- RICOH THETA 対応
 - スクリプト対応
 - グラフ描画機能
 - アセット登録を JSON に記述する機能

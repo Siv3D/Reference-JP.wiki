@@ -5,10 +5,10 @@
 * [動作環境](https://github.com/Siv3D/Reference-JP/wiki/動作環境)
 * [ライセンス](https://github.com/Siv3D/Reference-JP/wiki/ライセンス)
 * [よくある質問](https://github.com/Siv3D/Reference-JP/wiki/よくある質問)
-* [ギャラリー](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー) :sparkles:
+* [ギャラリー](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー)
 * [イベント](https://github.com/Siv3D/Reference-JP/wiki/イベント)
 * [マスコットキャラクター](https://github.com/Siv3D/Reference-JP/wiki/マスコットキャラクター)
-* [更新履歴](https://github.com/Siv3D/Reference-JP/wiki/更新履歴) :sparkles:
+* [更新履歴](https://github.com/Siv3D/Reference-JP/wiki/更新履歴)
 * [次期バージョン](https://github.com/Siv3D/Reference-JP/wiki/WorkInProgress)
 * [最新版の新機能サンプル](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-August-2016-の新機能サンプル)
 * [数字で見る Siv3D](https://github.com/Siv3D/Reference-JP/wiki/数字で見る-Siv3D)

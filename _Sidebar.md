@@ -77,6 +77,7 @@
 * [エフェクト](https://github.com/Siv3D/Reference-JP/wiki/エフェクト)
 * [マウスで円をつかんで動かす](https://github.com/Siv3D/Reference-JP/wiki/マウスで円をつかんで動かす) :sparkles: 
 * [名前入力画面](https://github.com/Siv3D/Reference-JP/wiki/名前入力画面) :sparkles: 
+* [忙しい人のためのゲームひな形](http://qiita.com/Reputeless/items/7701bfc5777560bb15bf) :sparkles:
 
 ### 入出力デバイス
 * [Tobii EyeX](https://github.com/Siv3D/Reference-JP/wiki/Tobii-EyeX)

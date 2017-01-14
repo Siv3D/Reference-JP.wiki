@@ -149,6 +149,7 @@
 * [他のアプリとの連係](https://github.com/Siv3D/Reference-JP/wiki/他のアプリとの連係)
 * [アドオン](https://github.com/Siv3D/Reference-JP/wiki/アドオン)
 * [Siv3D 用の .gitignore](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-用の-.gitignore)
+* [OpenCV を使う](https://github.com/Siv3D/Reference-JP/wiki/OpenCV)
 
 <details>
 <summary>管理用</summary>

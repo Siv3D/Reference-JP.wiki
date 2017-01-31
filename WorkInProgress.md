@@ -28,7 +28,7 @@
 * 暗号化対応ファイルアーカイブ
 * TaskSystem 更新 (Thanks @Rinifisu)
 
-## OpenSiv3D 0.0.6
+## OpenSiv3D 0.0.7
 2017 年 2 月リリース予定  
 https://github.com/Siv3D/OpenSiv3D
 

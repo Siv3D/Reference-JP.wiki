@@ -1,5 +1,5 @@
-## Siv3D February 2017
-2017 年 2 月リリース予定  
+## Siv3D March 2017
+2017 年 3 月リリース予定  
 
 - 新機能
  - **Myo 対応**
@@ -29,7 +29,7 @@
 * TaskSystem 更新 (Thanks @Rinifisu)
 
 ## OpenSiv3D 0.0.7
-2017 年 2 月リリース予定  
+2017 年 3 月リリース予定  
 https://github.com/Siv3D/OpenSiv3D
 
 ## TODO

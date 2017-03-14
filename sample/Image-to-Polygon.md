@@ -1,4 +1,5 @@
 <img alt="Image to Polygon" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/ImageToPolygon/ImageToPolygon.gif" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 

@@ -1,5 +1,7 @@
 ## 利用可能な Web カメラの一覧を取得する
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Webcam/enumerate.png?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -16,7 +18,9 @@ void Main()
 ```
 
 ## カメラの画像を表示する
+
 `DynamicTexture` は特殊な `Texture` で、内容を更新することができます。
+
 ```cpp
 # include <Siv3D.hpp>
 

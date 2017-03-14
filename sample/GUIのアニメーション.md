@@ -1,5 +1,7 @@
-##メッセージボックス
+## メッセージボックス
+
 <img alt="メッセージボックス" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/GUIAnimation/GUIAnimation1.gif" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -58,8 +60,11 @@ void Main()
     }
 }
 ```
-##タイトルメニュー
+
+## タイトルメニュー
+
 <img alt="タイトルメニュー" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/GUIAnimation/GUIAnimation2.gif" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 

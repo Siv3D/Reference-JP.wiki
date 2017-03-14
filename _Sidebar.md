@@ -1,5 +1,3 @@
-[:us: English](https://github.com/Siv3D/Reference-EN/wiki)
-
 ### Siv3D について
 * [Home](https://github.com/Siv3D/Reference-JP/wiki)
 * [ダウンロードとインストール](https://github.com/Siv3D/Reference-JP/wiki/ダウンロードとインストール)

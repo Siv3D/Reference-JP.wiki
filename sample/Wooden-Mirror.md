@@ -1,5 +1,7 @@
 <img alt="Wooden Mirror" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/WoodenMirror/WoodenMirror.png" width="640" height="480">  
+
 [Daniel Rozin / Wooden Mirror](http://www.smoothware.com/danny/woodenmirror.html)
+
 ```cpp
 # include <Siv3D.hpp>
 

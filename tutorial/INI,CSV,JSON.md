@@ -15,7 +15,9 @@ void Main()
 	ini.write(L"Text", L"color", Color(80, 200, 255));
 }
 ```
+
 作成される Tutorial-INI.ini
+
 > [Circle]  
 > center = (200,200)  
 > r = 100  
@@ -59,7 +61,9 @@ void Main()
 ```
 
 ## INI ファイルの更新を検知する
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Text-data/ini.gif?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -124,7 +128,9 @@ void Main()
 	writer.writeRow(20, 100, L"def", L"ghi");
 }
 ```
+
 作成される Tutorial-CSV.csv
+
 > "10","50","abc"  
 > "20","100","def","ghi"  
 
@@ -163,7 +169,9 @@ void Main()
 ```
 
 ## CSV ファイルの更新を検知する
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Text-data/csv.gif?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 

@@ -1,6 +1,8 @@
-##つぶやき
+## つぶやき
 <img alt="つぶやき" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/TwitterClient/TwitterClient1.png" width="640" height="480">  
+
 あらかじめ https://apps.twitter.com でTwitterアプリケーションを作成し、Consumer Key (API Key) と Consumer Secret (API Secret) を取得しておく必要があります。
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -48,8 +50,11 @@ void Main()
     }
 }
 ```
-##画像の投稿
+
+## 画像の投稿
+
 <img alt="画像の投稿" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/TwitterClient/TwitterClient2.png" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -114,8 +119,11 @@ void Main()
     }
 }
 ```
+
 ##ツイートページを開く
-画像は投稿できませんがTwitterアプリケーション登録は不要です。
+
+画像は投稿できませんが Twitter アプリケーション登録は不要です。
+
 ```cpp
 # include <Siv3D.hpp>
 

@@ -1,5 +1,7 @@
 ## 基本ウィジェット
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/GUI/widgets.png?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -63,7 +65,9 @@ void Main()
 ```
 
 ## GUI ウィンドウの位置と大きさ
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/GUI/pos.png?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -87,7 +91,9 @@ void Main()
 ```
 
 ## GUI のスタイルを変える
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/GUI/style.png?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -118,7 +124,9 @@ void Main()
 ```
 
 ## テキスト
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/GUI/text.png?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -138,7 +146,9 @@ void Main()
 ```
 
 ## ボタン
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/GUI/button.png?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -182,7 +192,9 @@ void Main()
 ```
 
 ## トグルスイッチ
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/GUI/toggleswitch.png?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -205,7 +217,9 @@ void Main()
 ```
 
 ## スライダー
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/GUI/slider.png?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -225,7 +239,9 @@ void Main()
 ```
 
 ## チェックボックス
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/GUI/checkbox.png?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -258,7 +274,9 @@ void Main()
 ```
 
 ## ラジオボタン
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/GUI/radiobutton.png?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -291,7 +309,9 @@ void Main()
 ```
 
 ## テキストフィールド
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/GUI/textfield.png?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -315,7 +335,9 @@ void Main()
 ```
 
 ## カラーパレット
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/GUI/colorpalette.png?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 

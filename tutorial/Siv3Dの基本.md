@@ -14,7 +14,9 @@ void Main()
 ```
 
 ## ウィンドウを表示しよう
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Getting-started-with-siv3d/window.png?raw=true" width="642" height="512">  
+
 **メインループ** `while (System::Update())` を書くと、**ウィンドウが閉じられる** か、**Esc キーが押される** までアプリケーションが実行され続けます。  
 メインループは 1 フレームで 1 周、一般的なパソコンでは 1 秒間に最大 60 周実行されます。  
 メインループ内にプログラムを書くことで、毎フレーム継続して絵を表示したり、入力を処理したりできます。
@@ -32,7 +34,9 @@ void Main()
 ```
 
 ## 画面の座標
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Getting-started-with-siv3d/window-coord.png?raw=true" width="682" height="552">  
+
 ウィンドウ内の黒い部分が画面（**クライアント領域**）です。  
 Siv3D ではクライアント領域に図形や画像を表示できます。  
 クライアント領域上の位置を表す **座標系** は、**右方向が +X** , **下方向が +Y** です。  
@@ -40,7 +44,9 @@ Siv3D ではクライアント領域に図形や画像を表示できます。
 したがって、一番左上の座標は (0,0)、右下の座標は (639,479) になります。  
 
 ## 動かそう
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Getting-started-with-siv3d/mouse.gif?raw=true" width="640" height="480">   
+
 マウスカーソルに従って白い円が動くプログラムです。  
 マウスカーソルの座標がオレンジ色の文字で表示されます。  
 詳しい仕組みは次の章以降で説明されます。  
@@ -62,7 +68,9 @@ void Main()
 ```
 
 ## カラフルにしよう
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Getting-started-with-siv3d/colors.gif?raw=true" width="640" height="480">   
+
 回転するカラフルな正方形を描いてみましょう。  
 詳しい仕組みは次の章以降で説明されます。  
 
@@ -88,7 +96,9 @@ void Main()
 ```
 
 ## １つだけ注意！
+
 これから先に進むと登場する `Texture`, `DynamicTexture`, `Image`, `Sound`, `Wave`, `Font` といった型のデータは、画像や音楽を準備する処理に少し時間がかかります。メインループの中で、毎フレーム作成することは避けてください。
+
 ```cpp
 // 間違ったプログラム
 # include <Siv3D.hpp>
@@ -112,6 +122,7 @@ void Main()
 
 メインループの前にあらかじめデータを用意すれば、時間のかかる処理は １ 度だけですみます。  
 以下のような効率の良いプログラムを書きましょう。
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -133,6 +144,7 @@ void Main()
 ```
 
 **上級者向け** の機能ですが、**アセット管理** を使うと、同じデータを何度もロードするミスを防げるだけでなく、ロードしたデータにプログラムのどこからでもアクセスできるようになります。
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -159,12 +171,16 @@ void Main()
 ## ワイド文字って何？
 
 Siv3D は文字の型に **ワイド文字** を使います。ワイド文字を使うには
+
 ```cpp
 L"あいうえお", L"Hello, world!", L'A', L'3'
 ```
+
 のように、文字や文字列のクオーテーションの前に `L` を置きます。  
 ワイド文字はひらがなや漢字を wchar 型 1 要素で表現できるため、日本語を簡単に扱えます。  
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Getting-started-with-siv3d/wchar.png?raw=true" width="640" height="480">   
+
 ```cpp
 # include <Siv3D.hpp>
 

@@ -1,5 +1,7 @@
-##デプスとボディを取得する
+## デプスとボディを取得する
+
 <img alt="デプスとボディの取得" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/KinectV1/KinectV1.png" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -51,9 +53,11 @@ void Main()
     }
 }
 ```
-##RGB画像を取得する
+## RGB画像を取得する
+
 `KinectV1::Start()`の引数で、取得する情報をカスタマイズできます。  
 ボディの取得にはデプスが必要です。
+
 ```cpp
 # include <Siv3D.hpp>
 

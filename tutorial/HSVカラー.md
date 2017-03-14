@@ -1,15 +1,21 @@
 ## HSV とは
+
 HSV とは、**色相（Hue）**, **彩度（Saturation）**, **明度（Value）** の 3 つの要素で色を表す方法です。  
 
 色相は赤っぽい、青っぽいといった「色あい」を表します。色相を環状に並べたものを色相環といい、赤は 0°, 黄色は 60°といったように、円上の角度で表現されます。  
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/HSV/hue.png?raw=true" width="480" height="407">  
+
 彩度は「鮮やかさ」を表します。色相が同じでも彩度が高ければ鮮やかに見え、低ければグレーに近くなります。彩度が 0 の場合は無彩色（黒、グレー、白）になります。  
 明度は「明るさ」を表します。明度が高ければ明るい色に、低ければ暗い色になります。  
 
 ## HSV 型
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/HSV/hsv.png?raw=true" width="640" height="480">  
+
 HSV 型の `h` は色相を色相環上の角度で表し、`s` は 0.0～1.0 の範囲で彩度を, `v` は 0.0～1.0 の範囲で明度を表します。  
 これまで `Color` を使っていた場面で `HSV` を使えます。
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -42,7 +48,9 @@ void Main()
 ```
 
 ## HSV を使った描画のサンプル
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/HSV/hsv2.png?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 

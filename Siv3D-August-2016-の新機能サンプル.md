@@ -1,7 +1,9 @@
 
 ## 文章読み上げ
+
 `Println()` と同じように `Say()` を使うと、テキストやデータを読み上げてくれます。
 より細かい制御や設定を行いたい場合は Speech.hpp ヘッダをご覧ください。
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -32,10 +34,12 @@ void Main()
 ```
 
 ## 3D 描画時のシャドウ
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/Others/August2016-1.png?raw=true" width="640" height="480">  
 Deferred Rendering 時に、`.drawShadow()` で影を描画できます。
 影をつくる光源の射影情報は `Graphics3D::SetShadowLight()` で設定します。  
 シャドウマップの解像度は `Graphics3D::SetShadowMapResolution()` で 16～8192 の範囲で設定します。デフォルトは 1024 です。
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -86,9 +90,11 @@ void Main()
 ```
 
 ## 視錐台
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/Others/August2016-2.png?raw=true" width="640" height="480">  
 3D カメラに写っている範囲を表す視錐台を `Camera` 型から取得できます。  
 `.intersects()` や `.contains()` 関数により、`Box` や `Sphere`, `Triangle3D` などの 3D 形状が視錐台と交差しているか、包含されているかを調べられます。  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -133,9 +139,11 @@ void Main()
 ```
 
 ## Transformer2D
+
 2D 描画やマウスカーソルに対するスケーリングや移動などの座標変換を Push / Pop するクラスです。  
 `Transformer2D` オブジェクトのスコープが有効な間、設定した座標変換が、それまでの座標変換に乗算する形で適用されます。
 第 3 引数に true を設定すると、マウスカーソルにも座標変換が適用されます。   
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -170,6 +178,7 @@ void Main()
 ```
 
 ## ScalableWindow
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/Others/August2016-8.png?raw=true" width="640" height="286">  
 マウス座標と 2D 描画の座標をウィンドウに合わせてスケーリングします。  
 `ScalableWindow::Setup()` で基準の解像度を設定し、基準の解像度を想定してプログラムを書けば対応できます。  
@@ -177,6 +186,7 @@ void Main()
 縮小時に `Vec2` 型でマウスカーソルの座標を得たい場合には `Mouse::PosF()` を使います。  
 
 参考比較: https://github.com/Siv3D/Reference-JP/wiki/ドットお絵かき
+
 ```cpp
 # include <Siv3D.hpp>
 # include <HamFramework.hpp>
@@ -217,9 +227,11 @@ void Main()
 ```
 
 ## 正投影
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/Others/August2016-3.png?raw=true" width="640" height="480">  
 `Cmaera` のパラメータを変更すると、3D 描画が正投影になります。詳しくは Camera.hpp ヘッダを確認してください。  
 現バージョンでは実験的な機能のため、`Mouse::Ray()` などの座標計算関連の機能とは連動しません。
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -245,7 +257,9 @@ void Main()
 ```
 
 ## クリップボードの更新検知
+
 最後に `Clipboard::HasChanged()` が呼ばれたあとに、クリップボードの中身が変更されたり消去されたりしたときに、`true` を返してそれを通知します。
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -267,8 +281,10 @@ void Main()
 ```
 
 ## MeshData::Capsule()
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/Others/August2016-4.png?raw=true" width="640" height="480">  
 MeshData で作成できる 3D 形状に、カプセル形状が追加されました。
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -294,8 +310,10 @@ void Main()
 ```
 
 ## IME::SetCompositionWindowPos()
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/Others/August2016-5.png?raw=true" width="640" height="480">  
 IME の日本語入力ウィンドウの表示位置を変更します。  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -315,6 +333,7 @@ void Main()
 ```
 
 ## Box2D と CameraBox2D と ScalableWindiow
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/Others/August2016-6.png?raw=true" width="640" height="480">  
 Box2D による物理演算を簡単に扱う機能です。  
 左クリックで長方形を出現させます。  
@@ -368,9 +387,11 @@ void Main()
 ```
 
 ## サンプルゲーム
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/Others/August2016-7.png?raw=true" width="640" height="480">  
 Box2D 機能を使ったサンプル 3D ゲームです。  
 XInput 対応コントローラでも操作できます。
+
 ```cpp
 # include <Siv3D.hpp>
 # include <HamFramework.hpp>

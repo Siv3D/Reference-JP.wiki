@@ -1,5 +1,7 @@
 <img alt="Sketch to Polygon" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/SketchToPolygon/SketchToPolygon.gif" width="640" height="480">  
+
 「[スケッチ](https://github.com/Siv3D/Reference-JP/wiki/スケッチ)」と「[Image to Polygon](https://github.com/Siv3D/Reference-JP/wiki/Image to Polygon)」の組み合わせです。
+
 ```cpp
 # include <Siv3D.hpp>
 

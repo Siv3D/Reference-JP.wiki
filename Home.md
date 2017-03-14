@@ -284,7 +284,7 @@ void Main()
 ```
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top8.gif?raw=true" width="320" height="240" align="left">
-地球<br clear="left">
+地球<br><img src="https://github.com/Siv3D/Siv3D-kun/blob/master/1/earth.png" width="210" height="210"><br clear="left">
 
 ```cpp
 # include <Siv3D.hpp>

@@ -237,6 +237,7 @@ void Main()
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top7.png?raw=true" width="320" height="240" align="left">
 Kinect<br clear="left">
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -277,7 +278,8 @@ void Main()
 ```
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top8.gif?raw=true" width="320" height="240" align="left">
-地球<br clear="left">
+地球<br><img src="https://github.com/Siv3D/OpenSiv3D/wiki/images/siv3d-kun-1-320.png" width="200" height="200"> <br clear="left">
+
 ```cpp
 # include <Siv3D.hpp>
 

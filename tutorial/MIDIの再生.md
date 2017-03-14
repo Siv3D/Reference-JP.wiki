@@ -237,7 +237,9 @@ void Main()
 ```
 
 ## 再生位置を取得する
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Midi/pos.png?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -267,7 +269,9 @@ void Main()
 ```
 
 ## 再生位置を変更する
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Midi/setpos.png?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -313,7 +317,9 @@ void Main()
 ```
 
 ## ループ再生する
+
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/tutorial/Midi/playloop.png?raw=true" width="640" height="480">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -341,7 +347,9 @@ void Main()
 ```
 
 ## MIDI メッセージを使って演奏する
+
 MIDI 規格に沿ってメッセージを送信することで音楽を演奏できます。
+
 ```cpp
 # include <Siv3D.hpp>
 

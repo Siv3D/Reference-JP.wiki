@@ -26,6 +26,7 @@ Kinect, Leap Motion, マイク、Web カメラ、ペンタブ、ゲームコン�
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top1.gif?raw=true" width="320" height="240" align="left">
 図形と文字<br clear="left">
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -44,6 +45,7 @@ void Main()
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top2.gif?raw=true" width="320" height="240" align="left">
 ペイント<br clear="left">
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -69,6 +71,7 @@ void Main()
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top3.gif?raw=true" width="320" height="240" align="left">
 ブロックくずし<br clear="left">
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -131,6 +134,7 @@ void Main()
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top4.gif?raw=true" width="320" height="240" align="left">
 対象定規<br clear="left">
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -176,7 +180,8 @@ void Main()
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top5.gif?raw=true" width="320" height="240" align="left">
 イラストから顔を検出<br clear="left">
-イラスト提供: [古古米](http://www.pixiv.net/member.php?id=583587) さん
+イラスト提供: <a href="http://www.pixiv.net/member.php?id=583587">古古米</a> さん
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -214,6 +219,7 @@ void Main()
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top6.gif?raw=true" width="320" height="240" align="left">
 オーディオスペクトラム<br clear="left">
+
 ```cpp
 # include <Siv3D.hpp>
 

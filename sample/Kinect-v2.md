@@ -1,5 +1,7 @@
-##デプスとボディを取得する
+## デプスとボディを取得する
+
 <img alt="デプスとボディの取得" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/KinectV2/KinectV2.png" width="480" height="399">  
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -48,7 +50,9 @@ void Main()
     }
 }
 ```
+
 ##すべての情報を取得する
+
 ```cpp
 # include <Siv3D.hpp>
 

@@ -51,7 +51,7 @@ void Main()
 }
 ```
 
-##すべての情報を取得する
+## すべての情報を取得する
 
 ```cpp
 # include <Siv3D.hpp>

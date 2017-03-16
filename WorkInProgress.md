@@ -1,24 +1,29 @@
-## Siv3D March 2017
-2017 年 3 月リリース予定  
+## Siv3D April 2017
+2017 年 3 月まつリリース予定  
 
 - 新機能
- - **Myo 対応**
- - AC 電源の接続状況や、バッテリー残量の取得機能を追加 (Thanks @voidproc)
- - クライアント画面外での左クリックを検出する Input::LeftClicked(), Input::LeftPressed() を追加 
- - Camera2D::setTargetPos(), Camera2D::setTargetScale() を追加 (Thanks @hamukun8686)
- - ScalableWindow に ContentScale オプションを追加 (Thanks @hamukun8686)
- - Texture, TextureRegion に region() / regionAt() を追加 (Thanks @Rinifisu)
- - CheckBox, RadioButton のテキスト色を変更可能に (Thanks 診断人)
- - 共役 Quaternion を求める Quaternion::operator - を追加 (Thanks @hamukun8686)
+  - **Myo 対応**
+  - AC 電源の接続状況や、バッテリー残量の取得機能を追加 (Thanks @voidproc)
+  - クライアント画面外での左クリックを検出する Input::LeftClicked(), Input::LeftPressed() を追加 
+  - Camera2D::setTargetPos(), Camera2D::setTargetScale() を追加 (Thanks @hamukun8686)
+  - ScalableWindow に ContentScale オプションを追加 (Thanks @hamukun8686)
+  - Texture, TextureRegion に region() / regionAt() を追加 (Thanks @Rinifisu)
+  - CheckBox, RadioButton のテキスト色を変更可能に (Thanks 診断人)
+  - 共役 Quaternion を求める Quaternion::operator - を追加 (Thanks @hamukun8686)
 - バグ修正
- - Graphics3D::ResetScene() でシャドウの設定がリセットされなかったバグを修正
- - WindoState::windowSizing が常に false になっていたバグを修正
- - MemoryWriter の assert の不具合を修正 (Thanks @agehama_)
+  - Graphics3D::ResetScene() でシャドウの設定がリセットされなかったバグを修正
+  - WindoState::windowSizing が常に false になっていたバグを修正
+  - MemoryWriter の assert の不具合を修正 (Thanks @agehama_)
 - 仕様変更
- - Vec2, Vec3, Vec4::setLength() の改善
- - Font::regionCenter() と同機能の Font::regionAt() を追加
+  - Vec2, Vec3, Vec4::setLength() の改善
+  - Font::regionCenter() と同機能の Font::regionAt() を追加
 
 実装計画  
+- Visual Studio 2017 対応
+- TaskSystem 更新 (Thanks @Rinifisu)
+
+## Siv3D June 2017
+
 * カスタムレンダリングパス (Thanks @oigami013)
 * drawShadow() のシェーダサポート (Thanks @oigami013)
 * Box2D Joint 全種類対応 (Thanks @hamukun8686, @agehama_)
@@ -26,14 +31,13 @@
 * 音声認識
 * 文字のグリフ取得（文字を MultiPolygon として取得）
 * 暗号化対応ファイルアーカイブ
-* TaskSystem 更新 (Thanks @Rinifisu)
 
 ## OpenSiv3D 0.0.8
 2017 年 3 月リリース予定  
 https://github.com/Siv3D/OpenSiv3D
 
 ## TODO
-- Visual Studio 2017 対応
+
 - UDP 通信
 - RICOH THETA 対応
 - スクリプト対応

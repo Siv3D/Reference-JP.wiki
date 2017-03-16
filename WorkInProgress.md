@@ -21,6 +21,7 @@
 実装計画  
 - Visual Studio 2017 対応
 - TaskSystem 更新 (Thanks @Rinifisu)
+- Box2D バグ修正
 
 ## Siv3D June 2017
 

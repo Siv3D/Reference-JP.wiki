@@ -1,29 +1,31 @@
-h2. ゲームとメディアアートのための C++ ライブラリ
-
+## ゲームとメディアアートのための C++ ライブラリ
 **Siv3D** は C++ で楽しく簡単にインタラクティブなアプリケーションを作れるライブラリです。2D / 3D グラフィックスやオーディオを自在にコントロールし、Kinect や Leap Motion, カメラやマイクといった様々なデバイスを使った複雑なインタラクションを短いコードで書けます。
 
-h2. すぐに、なんでも、新しく  
-
+## すぐに、なんでも、新しく  
 アプリケーション開発を楽しむための最良のツールです。
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/Feature-1.png?raw=true" width="231" height="238" align="left">
-<h3>短いコード</h3>数行～数十行のコードでインタラクティブなアプリケーションを開発できます。短時間で結果が得られるため、大学や専門学校のプログラミング教育でも活用されています。<br clear="left">
+<br><h3>短いコード</h3>
+数行～数十行のコードでインタラクティブなアプリケーションを開発できます。短時間で結果が得られるため、大学や専門学校のプログラミング教育でも活用されています。<br clear="left">
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/Feature-2.png?raw=true" width="231" height="238" align="left">
-<h3>音や画像を扱う豊富な機能</h3>音楽の再生や画像の表示、テンポやピッチの変更、波形編集、画像加工、AR マーカーの検出、Twitter への画像投稿といった様々な処理を易しいコードで実現します。<br clear="left">
+<br><h3>音や画像を扱う豊富な機能</h3>
+音楽の再生や画像の表示、テンポやピッチの変更、波形編集、画像加工、AR マーカーの検出、Twitter への画像投稿といった様々な処理を易しいコードで実現します。<br clear="left">
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/Feature-3.png?raw=true" width="231" height="238" align="left">
-<h3>10 種類以上の入力機器</h3>Kinect, Leap Motion, マイク、Web カメラ、ペンタブ、ゲームコントローラ、マルチタッチ、Arduino など、10 種類以上の入力機器を、2, 3 行のコードの追加で活用できます。<br clear="left">
+<br><h3>10 種類以上の入力機器</h3>
+Kinect, Leap Motion, マイク、Web カメラ、ペンタブ、ゲームコントローラ、マルチタッチ、Arduino など、10 種類以上の入力機器を、2, 3 行のコードの追加で活用できます。<br clear="left">
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/Feature-4.png?raw=true" width="231" height="238" align="left">
-<h3>最新の C++ 規格</h3>すべてのコードが最新の C++11/14 規格で書かれているため、Siv3D を使うことで新しい C++ の書き方を学習できます。(最新の C++ について知りたい方は <a href="http://www.slideshare.net/Reputeless/c11c14">こちら</a>)<br clear="left">
+<br><h3>最新の C++ 規格</h3>
+すべてのコードが最新の C++11/14 規格で書かれているため、Siv3D を使うことで新しい C++ の書き方を学習できます。(最新の C++ について知りたい方は <a href="http://www.slideshare.net/Reputeless/c11c14">こちら</a>)<br clear="left">
 
 
-h2. 完成への最短距離  
-
+## 完成への最短距離  
 洗練されたコードで、あらゆるアイデアを明快に表現します。
 
-<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top1.gif?raw=true" width="320" height="240" align="left">図形と文字<br clear="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top1.gif?raw=true" width="320" height="240" align="left">
+図形と文字<br clear="left">
 
 ```cpp
 # include <Siv3D.hpp>
@@ -41,7 +43,8 @@ void Main()
 }
 ```
 
-<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top2.gif?raw=true" width="320" height="240" align="left">ペイント<br clear="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top2.gif?raw=true" width="320" height="240" align="left">
+ペイント<br clear="left">
 
 ```cpp
 # include <Siv3D.hpp>
@@ -66,7 +69,8 @@ void Main()
 }
 ```
 
-<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top3.gif?raw=true" width="320" height="240" align="left">ブロックくずし<br clear="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top3.gif?raw=true" width="320" height="240" align="left">
+ブロックくずし<br clear="left">
 
 ```cpp
 # include <Siv3D.hpp>
@@ -128,7 +132,8 @@ void Main()
 }
 ```
 
-<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top4.gif?raw=true" width="320" height="240" align="left">対象定規<br clear="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top4.gif?raw=true" width="320" height="240" align="left">
+対象定規<br clear="left">
 
 ```cpp
 # include <Siv3D.hpp>
@@ -173,7 +178,8 @@ void Main()
 }
 ```
 
-<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top5.gif?raw=true" width="320" height="240" align="left">イラストから顔を検出<br clear="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top5.gif?raw=true" width="320" height="240" align="left">
+イラストから顔を検出<br clear="left">
 イラスト提供: <a href="http://www.pixiv.net/member.php?id=583587">古古米</a> さん
 
 ```cpp
@@ -211,7 +217,8 @@ void Main()
 }
 ```
 
-<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top6.gif?raw=true" width="320" height="240" align="left">オーディオスペクトラム<br clear="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top6.gif?raw=true" width="320" height="240" align="left">
+オーディオスペクトラム<br clear="left">
 
 ```cpp
 # include <Siv3D.hpp>
@@ -234,7 +241,8 @@ void Main()
 }
 ```
 
-<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top7.png?raw=true" width="320" height="240" align="left">Kinect<br clear="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top7.png?raw=true" width="320" height="240" align="left">
+Kinect<br clear="left">
 
 ```cpp
 # include <Siv3D.hpp>
@@ -275,7 +283,8 @@ void Main()
 }
 ```
 
-<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top8.gif?raw=true" width="320" height="240" align="left">地球<br><img src="https://github.com/Siv3D/Siv3D-kun/blob/master/1/earth.png" width="210" height="210"><br clear="left">
+<img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top8.gif?raw=true" width="320" height="240" align="left">
+地球<br><img src="https://github.com/Siv3D/Siv3D-kun/blob/master/1/earth.png" width="210" height="210"><br clear="left">
 
 ```cpp
 # include <Siv3D.hpp>

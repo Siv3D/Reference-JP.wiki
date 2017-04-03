@@ -34,8 +34,8 @@
 * 文字のグリフ取得（文字を MultiPolygon として取得）
 * 暗号化対応ファイルアーカイブ
 
-## OpenSiv3D 0.0.8
-2017 年 3 月リリース予定  
+## OpenSiv3D 0.0.9
+2017 年 4 月リリース予定  
 https://github.com/Siv3D/OpenSiv3D
 
 ## TODO

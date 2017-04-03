@@ -1,5 +1,5 @@
 ## Siv3D April 2017
-2017 年 3 月末リリース予定  
+2017 年 4 月リリース予定  
 
 - 新機能
   - **Myo 対応**
@@ -14,6 +14,7 @@
   - Graphics3D::ResetScene() でシャドウの設定がリセットされなかったバグを修正
   - WindoState::windowSizing が常に false になっていたバグを修正
   - MemoryWriter の assert の不具合を修正 (Thanks @agehama_)
+  - Light::attenuation の typo を修正 (Thanks @voidproc)
 - 仕様変更
   - Vec2, Vec3, Vec4::setLength() の改善
   - Font::regionCenter() と同機能の Font::regionAt() を追加

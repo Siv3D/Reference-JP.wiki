@@ -144,7 +144,7 @@
 * [色の表現](https://github.com/Siv3D/Reference-JP/wiki/色の表現)
 * [スプラッシュウィンドウ](https://github.com/Siv3D/Reference-JP/wiki/スプラッシュウィンドウ)
 * [ファイルの埋め込み](https://github.com/Siv3D/Reference-JP/wiki/ファイルの埋め込み)
-* [他のアプリとの連係](https://github.com/Siv3D/Reference-JP/wiki/他のアプリとの連係)
+* [他のアプリとの連係](https://github.com/Siv3D/Reference-JP/wiki/他のアプリとの連係) (ネットワーク)
 * [アドオン](https://github.com/Siv3D/Reference-JP/wiki/アドオン)
 * [Siv3D 用の .gitignore](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-用の-.gitignore)
 * [OpenCV を使う](https://github.com/Siv3D/Reference-JP/wiki/OpenCV) :sparkles: 

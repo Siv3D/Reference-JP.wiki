@@ -4,8 +4,10 @@
 
 コンパイル・実行のために以下の手順が必要です。
 
-* プロジェクトのプロパティ [VC++ ディレクトリ] で、Leap Motion SDK の include ディレクトリと、プロジェクトのターゲットプラットフォームに合わせて lib/x86 または lib/x64 ディレクトリへのパスを設定する
-* 実行ファイルのカレントディレクトリに Leap.dll を配置する
+* Leap Motion SDK を Leap Motion 公式 Web サイトからダウンロード
+* プロジェクトのプロパティを開き [VC++ ディレクトリ] で、インクルードディレクトリに Leap Motion SDK の include ディレクトリを追加する
+* 同様にライブラリディレクトリに、プロジェクトのターゲットプラットフォームに合わせて Leap Motion SDK の lib/x86 または lib/x64 ディレクトリへのパスを追加する
+* 実行ファイルのカレントディレクトリに Leap Motion SDK の Leap.dll を配置する
 
 ```cpp
 # include <Siv3D.hpp>

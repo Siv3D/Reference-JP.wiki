@@ -4,7 +4,7 @@
 
 コンパイル・実行のために以下の手順が必要です。
 
-* Leap Motion SDK を Leap Motion 公式 Web サイトからダウンロード
+* Leap Motion SDK を Leap Motion 公式 Web サイトからダウンロードする
 * プロジェクトのプロパティを開き [VC++ ディレクトリ] で、インクルードディレクトリに Leap Motion SDK の include ディレクトリを追加する
 * 同様にライブラリディレクトリに、プロジェクトのターゲットプラットフォームに合わせて Leap Motion SDK の lib/x86 または lib/x64 ディレクトリへのパスを追加する
 * 実行ファイルのカレントディレクトリに Leap Motion SDK の Leap.dll を配置する

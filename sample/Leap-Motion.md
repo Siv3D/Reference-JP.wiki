@@ -139,3 +139,80 @@ void Main()
     }
 }
 ```
+
+## ジェスチャーの情報を出力
+
+```cpp
+# include <Siv3D.hpp>
+# include <Siv3DAddon/LeapMotion.hpp>
+
+void Main()
+{
+    Window::Resize(1024, 640);
+
+    LeapMotion::RegisterAddon();
+
+    // ジェスチャーを有効に
+    LeapMotion::EnableGesture(LeapMotion::GestureType::Circle);
+    LeapMotion::EnableGesture(LeapMotion::GestureType::Swipe);
+    LeapMotion::EnableGesture(LeapMotion::GestureType::KeyTap);
+    LeapMotion::EnableGesture(LeapMotion::GestureType::ScreenTap);
+
+    while (System::Update())
+    {
+        Graphics3D::FreeCamera();
+
+        for (const auto& gesture : LeapMotion::Gestures())
+        {
+            Println(gesture.gestureName);
+
+            if (gesture.type == LeapMotion::GestureType::Circle)
+            {
+                Println(gesture.pos);
+                Println(gesture.direction);
+                Println(gesture.progress);
+                Println(gesture.radius);
+                Println(gesture.clockwiseness == LeapMotion::CircleClockwiseness::Clockwise);
+            }
+            else if (gesture.type == LeapMotion::GestureType::Swipe)
+            {
+                Println(gesture.pos);
+                Println(gesture.direction);
+                Println(gesture.speed);
+                Println(gesture.startPos);
+            }
+            else if (gesture.type == LeapMotion::GestureType::KeyTap)
+            {
+                Println(gesture.pos);
+                // Siv3DAddon/LeapMotion.hpp (572) を g.direction = ToVec3(keytapGesture.direction()); に修正！
+                Println(gesture.direction);
+            }
+            else if (gesture.type == LeapMotion::GestureType::ScreenTap)
+            {
+                Println(gesture.pos);
+                Println(gesture.direction);
+            }
+        }
+
+        for (const auto& hand : LeapMotion::Hands())
+        {
+            const Vec3 scaledPos = hand.pos*0.05;
+
+            Sphere(scaledPos, 0.5).draw(HSV(hand.id * 30).toColor());
+
+            const Vec2 screenBase = Graphics3D::ToScreenPos(scaledPos).xy();
+
+            for (const auto& finger : hand.fingers)
+            {
+                for (const auto& joint : finger.joints)
+                {
+                    Sphere(joint*0.05, 0.2).draw(HSV(finger.id * 10).toColor());
+                }
+            }
+        }
+
+        Box(1).draw();
+    }
+}
+```
+

@@ -1,15 +1,14 @@
-Siv3D ユーザのためのグループチャットです。目的別のチャンネル（チャットルーム）が用意され、Siv3D ユーザ助け合い所 よりカジュアルに Siv3D について話したり、自分の作品を紹介したりできます。Siv3D 本体の開発に興味のある方のためのチャンネルでは、開発状況をいちはやく共有するほか、新機能の共同開発も行っています。閲覧のみや無言も OK で、いつでも退会可能です。
+Siv3D ユーザのためのグループチャットです。目的別のチャンネル（チャットルーム）が用意され、Siv3D について話したり、質問をしたり、自分の作品を紹介したりできます。Siv3D 本体の開発に興味のある方のためのチャンネルもあり、開発状況をいちはやく共有するほか、新機能の共同開発も行っています。閲覧のみや無言も OK で、いつでも退会可能です。
 
-<b><a href="https://siv3d-slackin.herokuapp.com/">:incoming_envelope: Siv3D Slack への招待メールを受け取る</a></b>
+- [Siv3D ユーザコミュニティ Slack に参加する](https://join.slack.com/t/siv3d/shared_invite/enQtNjM4NzQ0MzEyMzUzLTEzNDBkNWVkMTY0OGU5OWQxOTk3NjczMjk0OGJhYzJjOThjZjQ1YmYzMWU2NzQ5NTQ4ODg3NzE2ZmE0NmVlMTM)　<img src="https://siv3d-slackin.herokuapp.com/badge.svg" width="92" style="display: inline; margin:none; box-shadow: none;">
 
 ### 現在の public チャンネル一覧
-参加が完了すると、Siv3D グループチャットの以下の 6 つのチャンネルにアクセスできます。
+参加が完了すると、Siv3D グループチャットの以下の 5 つのチャンネルにアクセスできます。
 
 * **#beginner**　Siv3D を使った開発についての相談
 * **#improve-siv3d**　Siv3D の機能や今後についての議論
 * **#news_readonly**　重要なアップデートなどの連絡
 * **#openspace**　自由に話せる雑談チャンネル
-* **#wg_slack**　グループチャットの運用についての議論
 * **#self-introduction**　自己紹介用のチャンネル
 
 ### 参加の注意

@@ -3,7 +3,6 @@
 * [ダウンロードとインストール](https://github.com/Siv3D/Reference-JP/wiki/ダウンロードとインストール)
 * [主な機能](https://github.com/Siv3D/Reference-JP/wiki/主な機能)
 * [動作環境](https://github.com/Siv3D/Reference-JP/wiki/動作環境)
-* [ライセンス](https://github.com/Siv3D/Reference-JP/wiki/ライセンス)
 * [ギャラリー](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー)
 * [更新履歴](https://github.com/Siv3D/Reference-JP/wiki/更新履歴)
 * [最新版の新機能サンプル](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-August-2016-の新機能サンプル)

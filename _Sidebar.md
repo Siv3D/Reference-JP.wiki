@@ -7,10 +7,6 @@
 * [更新履歴](https://github.com/Siv3D/Reference-JP/wiki/更新履歴)
 * [最新版の新機能サンプル](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-August-2016-の新機能サンプル)
 
-### サポート
-* [ユーザ助け合い所](https://siv3d.jp/bbs/patio.cgi)
-* [Slack](https://github.com/Siv3D/Reference-JP/wiki/Slack)
-
 ### [入門チュートリアル](https://github.com/Siv3D/Reference-JP/wiki/入門チュートリアル)
 1. [Siv3D の基本](https://github.com/Siv3D/Reference-JP/wiki/Siv3D%E3%81%AE%E5%9F%BA%E6%9C%AC)
 1. [図形を描く](https://github.com/Siv3D/Reference-JP/wiki/%E5%9B%B3%E5%BD%A2%E3%82%92%E6%8F%8F%E3%81%8F)

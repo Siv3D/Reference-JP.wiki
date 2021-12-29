@@ -4,14 +4,9 @@
 * [主な機能](https://github.com/Siv3D/Reference-JP/wiki/主な機能)
 * [動作環境](https://github.com/Siv3D/Reference-JP/wiki/動作環境)
 * [ライセンス](https://github.com/Siv3D/Reference-JP/wiki/ライセンス)
-* [よくある質問](https://github.com/Siv3D/Reference-JP/wiki/よくある質問)
 * [ギャラリー](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー)
-* [マスコットキャラクター](https://github.com/Siv3D/Reference-JP/wiki/マスコットキャラクター)
 * [更新履歴](https://github.com/Siv3D/Reference-JP/wiki/更新履歴)
-* [次期バージョン](https://github.com/Siv3D/Reference-JP/wiki/WorkInProgress)
 * [最新版の新機能サンプル](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-August-2016-の新機能サンプル)
-* [数字で見る Siv3D](https://github.com/Siv3D/Reference-JP/wiki/数字で見る-Siv3D)
-* [リファレンスの修正・寄稿](https://github.com/Siv3D/Reference-JP/wiki/リファレンスの修正・寄稿)
 
 ### サポート
 * [ユーザ助け合い所](https://siv3d.jp/bbs/patio.cgi)
@@ -145,8 +140,3 @@
 * [アドオン](https://github.com/Siv3D/Reference-JP/wiki/アドオン)
 * [Siv3D 用の .gitignore](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-用の-.gitignore)
 * [OpenCV を使う](https://github.com/Siv3D/Reference-JP/wiki/OpenCV) :sparkles: 
-
-<details>
-<summary>管理用</summary>
- [記事編集ガイドライン](https://github.com/Siv3D/Reference-JP/wiki/記事編集ガイドライン)  
-</details>
